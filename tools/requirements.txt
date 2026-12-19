@@ -1,0 +1,2 @@
+verbecc==2.1.0
+anthropic

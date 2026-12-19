@@ -1,0 +1,479 @@
+{
+ "title": "El arte de desconectar",
+ "speakers": [
+  "Lucía",
+  "Mateo"
+ ],
+ "audio": "01_El_arte_de_desconectar.wav",
+ "duration": 686.2264,
+ "lines": [
+  {
+   "index": 1,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "¡Hola, Mateo! Qué alegría verte. ¿Hace cuánto que no tomamos un café juntos sin mirar el reloj?",
+   "start": 0.6,
+   "end": 6.0547,
+   "file": "lines/001_Lucía_1453af3d.wav"
+  },
+  {
+   "index": 2,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "¡Hola, Lucía! Pues fácil unas tres semanas. Entre las entregas de la oficina, las reuniones de última hora y los mensajes que llegan a todas horas, el tiempo vuela. Hoy por fin he podido terminar a las cinco y venir caminando.",
+   "start": 6.6547,
+   "end": 19.4731,
+   "file": "lines/002_Mateo_e24ce73d.wav"
+  },
+  {
+   "index": 3,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "Qué bien se siente caminar sin prisa, ¿verdad? Yo esta mañana he intentado empezar el día despacio, pero en cuanto encendí el ordenador ya tenía doce correos urgentes. A veces siento que el trabajo entra en mi casa incluso cuando no estoy trabajando.",
+   "start": 20.0731,
+   "end": 34.2403,
+   "file": "lines/003_Lucía_c908212e.wav"
+  },
+  {
+   "index": 4,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Te entiendo perfectamente. A mí me pasa lo mismo con el teléfono. Si escucho una notificación por la noche, aunque no sea nada importante, ya me quedo pensando en lo que tengo que hacer al día siguiente. ¿Tú has probado a poner límites?",
+   "start": 34.8403,
+   "end": 48.1435,
+   "file": "lines/004_Mateo_b09d2e21.wav"
+  },
+  {
+   "index": 5,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "Sí, hace un mes decidí apagar las notificaciones del correo profesional a partir de las siete de la tarde. Al principio me daba un poco de miedo porque pensaba que me perdería algo importante, pero la verdad es que no ha pasado nada grave. Si hay una emergencia real, me llaman por teléfono.",
+   "start": 48.7435,
+   "end": 64.564,
+   "file": "lines/005_Lucía_d173247d.wav"
+  },
+  {
+   "index": 6,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Eso suena muy sensato. Yo debería hacer algo parecido, pero siempre me pongo excusas. Digo que solo voy a revisar una cosa rápida y, de repente, llevo cuarenta minutos respondiendo mensajes o mirando tareas pendientes.",
+   "start": 65.164,
+   "end": 78.5901,
+   "file": "lines/006_Mateo_e2d5b034.wav"
+  },
+  {
+   "index": 7,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "Es que las pantallas nos atrapan sin que nos demos cuenta. El otro día leí un artículo sobre lo difícil que es concentrarse hoy en día cuando estamos cambiando de actividad cada pocos minutos. Decían que el cerebro necesita tiempo para descansar y que, si no paramos, al final rendimos peor.",
+   "start": 79.1901,
+   "end": 95.469,
+   "file": "lines/007_Lucía_4ef35c61.wav"
+  },
+  {
+   "index": 8,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Totalmente de acuerdo. Ayer mismo estuve toda la tarde intentando escribir un informe. Abría el documento, luego miraba el móvil, después revisaba una pestaña del navegador y, cuando quise darme cuenta, habían pasado dos horas y apenas había escrito un párrafo.",
+   "start": 96.069,
+   "end": 111.5398,
+   "file": "lines/008_Mateo_9caeb210.wav"
+  },
+  {
+   "index": 9,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "A mí me ayuda mucho dividir la tarde en bloques. Por ejemplo, trabajo durante cuarenta y cinco minutos concentrada y luego descanso diez minutos. Durante esos diez minutos me levanto, estiro las piernas o me preparo una infusión, pero no miro redes sociales. Si miro el móvil, el descanso no parece descanso.",
+   "start": 112.1398,
+   "end": 130.2,
+   "file": "lines/009_Lucía_0e3c3eb6.wav"
+  },
+  {
+   "index": 10,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Qué buena idea. Cuando miro redes sociales en un descanso, a veces termino viendo noticias que me preocupan o vídeos que me hacen comparar mi vida con la de otras personas. En vez de relajarme, me canso más.",
+   "start": 130.8,
+   "end": 142.7597,
+   "file": "lines/010_Mateo_859f650d.wav"
+  },
+  {
+   "index": 11,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "Claro, porque sigues procesando información. El descanso de verdad consiste en bajar el ritmo, dejar que la mente respire un poco. Por eso me gusta tanto salir a correr o pasear por el parque sin auriculares. Solo escuchar los pájaros, los pasos o el viento ya cambia el humor.",
+   "start": 143.3597,
+   "end": 159.0137,
+   "file": "lines/011_Lucía_e2e4e903.wav"
+  },
+  {
+   "index": 12,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "A mí me encantaba salir a correr antes, sobre todo por las mañanas antes de empezar a trabajar. Ahora me cuesta más levantarme temprano porque me acuesto tarde. No sé si es por culpa de las series, del móvil o simplemente porque no me siento cansado a la hora de dormir.",
+   "start": 159.6137,
+   "end": 174.9683,
+   "file": "lines/012_Mateo_db5cfb7e.wav"
+  },
+  {
+   "index": 13,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "Puede ser una mezcla de todo. Si estamos delante de una pantalla hasta justo antes de cerrar los ojos, cuesta más dormir bien. Yo noté una gran diferencia cuando empecé a leer un libro en papel durante veinte minutos antes de acostarme. Me entra sueño mucho más rápido y descanso mejor.",
+   "start": 175.5683,
+   "end": 192.0503,
+   "file": "lines/013_Lucía_c7237764.wav"
+  },
+  {
+   "index": 14,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Yo tengo un libro en la mesita de noche desde hace dos meses y todavía voy por la página cuarenta. Cada noche pienso que voy a leer un rato, pero acabo encendiendo la televisión o revisando el móvil \"un momento\".",
+   "start": 192.6502,
+   "end": 204.9051,
+   "file": "lines/014_Mateo_49bec513.wav"
+  },
+  {
+   "index": 15,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "No te juzgues tampoco, Mateo. Todos tenemos épocas en las que estamos más cansados o más dispersos. Lo importante es darse cuenta de qué nos hace bien y qué nos quita energía. ¿Qué es lo que más te recarga las pilas cuando tienes un fin de semana libre?",
+   "start": 205.5051,
+   "end": 219.793,
+   "file": "lines/015_Lucía_06ffb07e.wav"
+  },
+  {
+   "index": 16,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Sin duda, quedar con amigos, cocinar algo rico sin prisas y hacer algún plan al aire libre. El sábado pasado fuimos a la sierra unos amigos y yo, y pasamos todo el día caminando. No había casi cobertura en algunas zonas y, sinceramente, fue un alivio. Nadie miraba el teléfono cada dos minutos.",
+   "start": 220.393,
+   "end": 237.3186,
+   "file": "lines/016_Mateo_e7e0e8d3.wav"
+  },
+  {
+   "index": 17,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "Qué maravilla. Estar en un lugar sin cobertura te obliga a estar presente en el momento. Cuando estamos con otras personas pero miramos la pantalla, es como si no estuviéramos del todo ahí. A mí me molesta un poco cuando quedo con alguien para cenar y esa persona deja el teléfono boca arriba sobre la mesa todo el tiempo.",
+   "start": 237.9186,
+   "end": 255.6152,
+   "file": "lines/017_Lucía_23c665f2.wav"
+  },
+  {
+   "index": 18,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Sí, da la sensación de que está pendiente de otra cosa, como si la conversación no fuera lo primero. Por eso intento guardar el móvil en la mochila cuando estoy charlando con alguien. Así me concentro mejor en lo que me cuentan y disfrutamos más del encuentro.",
+   "start": 256.2152,
+   "end": 270.6076,
+   "file": "lines/018_Mateo_7ed75480.wav"
+  },
+  {
+   "index": 19,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "Es un detalle pequeño, pero cambia mucho la calidad del tiempo que compartimos. Además, la tecnología también tiene cosas muy buenas, ¿eh? No todo es negativo. Gracias a las videollamadas puedo hablar con mi familia, que vive lejos, y con herramientas digitales puedo organizar proyectos mucho más rápido que antes.",
+   "start": 271.2076,
+   "end": 288.4773,
+   "file": "lines/019_Lucía_e1acbd55.wav"
+  },
+  {
+   "index": 20,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Por supuesto. Sería absurdo decir que la tecnología es mala en sí misma. El problema no es tener estas herramientas, sino cómo las usamos y cuánto espacio les damos. A veces nos cuesta poner un límite porque todo está diseñado para llamar nuestra atención.",
+   "start": 289.0773,
+   "end": 303.6802,
+   "file": "lines/020_Mateo_e3a10b1e.wav"
+  },
+  {
+   "index": 21,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "Exacto. Las aplicaciones están pensadas para que pasemos más tiempo dentro de ellas. Si no decidimos conscientemente cuándo cerrarlas, es muy fácil perder la noción del tiempo. Yo he quitado casi todas las notificaciones que no son imprescindibles.",
+   "start": 304.2802,
+   "end": 318.6415,
+   "file": "lines/021_Lucía_8ad27398.wav"
+  },
+  {
+   "index": 22,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "¿Y no te sientes desconectada? A veces la gente tiene miedo de quedarse fuera de algo si no está al día de todo.",
+   "start": 319.2415,
+   "end": 325.6755,
+   "file": "lines/022_Mateo_076ac082.wav"
+  },
+  {
+   "index": 23,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "Al principio sentía un poquito de curiosidad, pero con el tiempo me di cuenta de que las cosas realmente importantes llegan igual. Si un amigo necesita algo o quiere quedar, me escribe o me llama. No necesito enterarme de cada comentario en un grupo de chat al instante.",
+   "start": 326.2755,
+   "end": 341.2478,
+   "file": "lines/023_Lucía_e3aa3c6f.wav"
+  },
+  {
+   "index": 24,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Qué razón tienes. Hay grupos que son un no parar de mensajes, audios de tres minutos y fotos. A veces los dejo sin leer durante días y luego, cuando los abro, ya han cambiado de tema cinco veces.",
+   "start": 341.8478,
+   "end": 353.224,
+   "file": "lines/024_Mateo_879e80f5.wav"
+  },
+  {
+   "index": 25,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "¡Tal cual! A veces uno entra pensando que se ha perdido una conversación súper importante y resulta que solo estaban decidiendo qué pizza pedir el viernes pasado.",
+   "start": 353.824,
+   "end": 363.1827,
+   "file": "lines/025_Lucía_bc5f4114.wav"
+  },
+  {
+   "index": 26,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "¡Qué risa! Es verdad, muchísima información no es urgente ni necesaria. Supongo que parte del estrés moderno viene de intentar estar disponibles para todo y para todos todo el tiempo.",
+   "start": 363.7828,
+   "end": 374.6054,
+   "file": "lines/026_Mateo_01c15b2c.wav"
+  },
+  {
+   "index": 27,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "Sí, y además nos hemos acostumbrado a responder rápido. Si tardamos unas horas en contestar un mensaje, ya nos sentimos culpables o pensamos que el otro se va a enfadar. Pero en realidad la mayoría de la gente entiende que tenemos vida, trabajo y momentos de descanso.",
+   "start": 375.2054,
+   "end": 390.4225,
+   "file": "lines/027_Lucía_27699d87.wav"
+  },
+  {
+   "index": 28,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Claro, todos estamos en la misma situación. Cuando un amigo tarda en contestarme, no pienso mal; simplemente imagino que está ocupado o descansando. Deberíamos aplicarnos esa misma paciencia a nosotros mismos.",
+   "start": 391.0225,
+   "end": 403.4469,
+   "file": "lines/028_Mateo_cebb58fe.wav"
+  },
+  {
+   "index": 29,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "Qué gran frase. Nos exigimos muchísimo más de lo que le exigiríamos a cualquier otra persona. Si un amigo nos dice que está agotado, le decimos que descanse y que se cuide. Pero cuando somos nosotros los que estamos cansados, seguimos apretando el acelerador.",
+   "start": 404.0469,
+   "end": 418.5476,
+   "file": "lines/029_Lucía_69b52b36.wav"
+  },
+  {
+   "index": 30,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Porque nos cuesta parar. A veces parece que estar ocupado es sinónimo de ser importante o productivo, cuando no siempre es así. Se puede trabajar muchas horas y avanzar poco, o trabajar con calma y hacer cosas de mucha calidad.",
+   "start": 419.1476,
+   "end": 432.6255,
+   "file": "lines/030_Mateo_0a08dfe1.wav"
+  },
+  {
+   "index": 31,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "Pienso exactamente igual. La calidad importa mucho más que la cantidad de horas delante de una mesa. Cuando estoy descansada, resuelvo los problemas en la mitad de tiempo y de mejor humor. Cuando estoy agotada, cometo errores tontos y me frustro con facilidad.",
+   "start": 433.2255,
+   "end": 447.633,
+   "file": "lines/031_Lucía_9896d51f.wav"
+  },
+  {
+   "index": 32,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "A mí me pasa que, si estoy cansado, me cuesta tomar decisiones, hasta las más pequeñas. Por ejemplo, llego a casa a las ocho de la tarde y no sé ni qué cenar. Termino pidiendo comida a domicilio o comiendo cualquier cosa rápida, y luego me siento un poco pesada.",
+   "start": 448.233,
+   "end": 462.9805,
+   "file": "lines/032_Mateo_9a2577d5.wav"
+  },
+  {
+   "index": 33,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "Organizar un menú sencillo para la semana ayuda muchísimo en esos días. No hace falta cocinar platos complicados; tener un par de opciones listas, como verduras asadas, arroz o una sopa, te quita un peso de encima cuando llegas sin energía.",
+   "start": 463.5805,
+   "end": 477.6769,
+   "file": "lines/033_Lucía_2c4d882c.wav"
+  },
+  {
+   "index": 34,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Qué buen consejo. El domingo por la tarde podría dedicar una hora a planificar las comidas de lunes a jueves. Así no tengo que pensar en eso cada noche después de trabajar.",
+   "start": 478.2769,
+   "end": 488.4813,
+   "file": "lines/034_Mateo_9ae76531.wav"
+  },
+  {
+   "index": 35,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "Verás qué alivio sientes el miércoles por la noche cuando ya sabes qué vas a cenar y no tienes que ir al supermercado con hambre y cansancio. Es una forma de cuidarte por adelantado.",
+   "start": 489.0813,
+   "end": 499.2837,
+   "file": "lines/035_Lucía_9a97874d.wav"
+  },
+  {
+   "index": 36,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Hablando de cuidarse, ¿tú has notado algún cambio en tu forma de trabajar desde que empezaste en tu puesto actual?",
+   "start": 499.8837,
+   "end": 505.9639,
+   "file": "lines/036_Mateo_87134255.wav"
+  },
+  {
+   "index": 37,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "Bastante. Al principio quería demostrar que podía con todo y decía que sí a casi cualquier petición. Aprendí rápido que decir \"sí\" a todo sin mirar tu agenda solo lleva a acumular estrés. Ahora intento priorizar mejor y comunicar con claridad qué se puede hacer hoy y qué puede esperar hasta mañana.",
+   "start": 506.5639,
+   "end": 523.686,
+   "file": "lines/037_Lucía_017a426c.wav"
+  },
+  {
+   "index": 38,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Decir que no con educación es una habilidad súper útil, y no es nada fácil. A mí todavía me cuesta cuando un compañero me pide ayuda justo cuando estoy apurado con algo mío. Quiero ser amable y ayudar, pero luego me quedo retrasado con mis propias tareas.",
+   "start": 524.286,
+   "end": 539.0145,
+   "file": "lines/038_Mateo_a2ff679d.wav"
+  },
+  {
+   "index": 39,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "Te entiendo. A veces puedes ayudar, pero en otro momento: \"Ahora mismo no puedo, pero a las cuatro tengo veinte minutos libres y lo miramos juntos\". Así ayudas, pones un límite y no te desorganizas.",
+   "start": 539.6145,
+   "end": 550.8618,
+   "file": "lines/039_Lucía_3beecad7.wav"
+  },
+  {
+   "index": 40,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Esa respuesta es muy práctica. No es un \"no\" seco, sino una forma de organizar el tiempo de los dos. Voy a intentar usarla esta semana.",
+   "start": 551.4618,
+   "end": 559.212,
+   "file": "lines/040_Mateo_5aae4cfd.wav"
+  },
+  {
+   "index": 41,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "Ya me contarás qué tal funciona. También ayuda mucho desconectar al terminar la jornada con algún ritual sencillo. Por ejemplo, cerrar el ordenador, recoger la mesa y dar una vuelta de diez minutos antes de entrar en casa o empezar otra actividad.",
+   "start": 559.812,
+   "end": 574.3081,
+   "file": "lines/041_Lucía_8180e9b3.wav"
+  },
+  {
+   "index": 42,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Como una transición entre el trabajo y la vida personal. Tiene sentido, porque cuando trabajas desde casa o estás cerca del despacho, la frontera se borra fácilmente.",
+   "start": 574.9081,
+   "end": 584.8834,
+   "file": "lines/042_Mateo_65d2dcc5.wav"
+  },
+  {
+   "index": 43,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "Mucho. Si terminas una reunión difícil y en dos minutos estás en la cocina intentando relajarte, es normal que sigas pensando en lo que han dicho. Dar un paseo corto o cambiar de ropa ayuda a marcar el final de la jornada.",
+   "start": 585.4834,
+   "end": 598.1798,
+   "file": "lines/043_Lucía_df951e7d.wav"
+  },
+  {
+   "index": 44,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Es verdad, cuando me cambio de ropa al llegar a casa ya siento que empieza otro momento del día. Si me quedo con la misma ropa de trabajar, sigo un poco en modo oficina.",
+   "start": 598.7798,
+   "end": 608.43,
+   "file": "lines/044_Mateo_ca060926.wav"
+  },
+  {
+   "index": 45,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "Son pequeños hábitos que parecen tonterías, pero a la mente le sirven como señales. Igual que tomar un café por la mañana nos ayuda a despertar, tener una rutina para bajar el ritmo por la tarde nos ayuda a desconectar.",
+   "start": 609.03,
+   "end": 621.5837,
+   "file": "lines/045_Lucía_530c54b8.wav"
+  },
+  {
+   "index": 46,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Me gusta esa idea de las señales. Al final, se trata de crear un ritmo que nos permita trabajar bien, pero también vivir tranquilos, disfrutar de las aficiones y pasar tiempo con la gente que queremos.",
+   "start": 622.1837,
+   "end": 633.6876,
+   "file": "lines/046_Mateo_ee764c75.wav"
+  },
+  {
+   "index": 47,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "Exacto. El trabajo es una parte importante de nuestra vida, pero no es lo único. Si descuidamos la salud, las amistades o el descanso, tarde o temprano el cuerpo y la cabeza nos avisan.",
+   "start": 634.2876,
+   "end": 645.2943,
+   "file": "lines/047_Lucía_d97eec3d.wav"
+  },
+  {
+   "index": 48,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "A mí ya me han avisado varias veces con dolores de cuello, falta de sueño o mal humor. Por eso hoy me ha alegrado tanto aceptar tu invitación y venir a charlar un rato. Hacía falta.",
+   "start": 645.8943,
+   "end": 656.2192,
+   "file": "lines/048_Mateo_63ba7fc4.wav"
+  },
+  {
+   "index": 49,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "A mí también me hacía muchísima falta. Además, este café está buenísimo y la conversación ha pasado volando.",
+   "start": 656.8192,
+   "end": 663.4786,
+   "file": "lines/049_Lucía_43fb232c.wav"
+  },
+  {
+   "index": 50,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "¡Sí, casi ni nos hemos dado cuenta! ¿Repetimos pronto? Prometo intentar llegar con menos prisa y con el móvil en silencio.",
+   "start": 664.0786,
+   "end": 671.0879,
+   "file": "lines/050_Mateo_9d305ce5.wav"
+  },
+  {
+   "index": 51,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "Hecho. La próxima vez elegimos un sitio tranquilo, dejamos el teléfono en el bolsillo y nos ponemos al día sin prisas. ¡Qué tengas una tarde estupenda, Mateo!",
+   "start": 671.6879,
+   "end": 681.0055,
+   "file": "lines/051_Lucía_5ddc6a72.wav"
+  },
+  {
+   "index": 52,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "¡Igualmente, Lucía! Cuídate mucho y descansa este fin de semana.",
+   "start": 681.6055,
+   "end": 685.6264,
+   "file": "lines/052_Mateo_bf24026e.wav"
+  }
+ ]
+}

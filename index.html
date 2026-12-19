@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Charla — learn Spanish one word at a time</title>
+  <meta name="description" content="Watch Spanish conversations, tap any word for its English meaning, conjugations and tenses.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#/">
+      <img src="icons/icon.svg" alt="" width="30" height="30">
+      <span class="brand-name">Charla</span>
+      <span class="brand-tag">learn Spanish one word at a time</span>
+    </a>
+    <nav class="nav">
+      <a href="#/" data-nav="home">Conversations</a>
+      <a href="#/saved" data-nav="saved">Saved <span class="badge" id="saved-count">0</span></a>
+    </nav>
+  </header>
+
+  <main id="app" aria-live="polite">
+    <p class="loading">Loading…</p>
+  </main>
+
+  <!-- word panel: side panel on desktop, bottom sheet on phones -->
+  <div class="sheet-backdrop" id="sheet-backdrop" hidden></div>
+  <aside class="word-panel" id="word-panel" aria-label="Word details" hidden>
+    <div class="sheet-handle" id="sheet-handle" aria-hidden="true"></div>
+    <div class="wp-head">
+      <div class="wp-tabs" role="tablist" id="wp-tabs"></div>
+      <button class="icon-btn" id="wp-close" aria-label="Close">✕</button>
+    </div>
+    <div class="wp-body" id="wp-body"></div>
+  </aside>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
