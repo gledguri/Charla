@@ -1,0 +1,1155 @@
+{
+ "title": "El regreso a la ciudad: cambios en la vida cotidiana y en el trabajo",
+ "speakers": [
+  "Narrador",
+  "Lucía",
+  "Mateo"
+ ],
+ "audio": "03_El_regreso_a_la_ciudad.wav",
+ "duration": 1040.5937,
+ "lines": [
+  {
+   "index": 1,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "El narrador observa a dos amigos, Lucía y Mateo, sentados en una cafetería cerca del río en una tarde fresca de otoño. Hace tres años que Mateo se mudó al extranjero para estudiar y trabajar, mientras que Lucía se quedó en su ciudad natal y empezó a desarrollar su carrera profesional. Durante casi dos horas, conversan sobre cómo ha cambiado su manera de vivir, trabajar y relacionarse con el entorno. El narrador interviene de vez en cuando para describir el ambiente, los gestos de los personajes y las pequeñas tensiones o acuerdos que surgen entre ellos.",
+   "start": 0.6,
+   "end": 33.2722,
+   "file": "lines/001_Narrador_58a6097c.wav"
+  },
+  {
+   "index": 2,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "¡No me puedo creer que ya lleves aquí dos semanas!",
+   "start": 33.8722,
+   "end": 36.7072,
+   "file": "lines/002_Lucía_0f2875f0.wav"
+  },
+  {
+   "index": 3,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "Dice Lucía, dejando su taza de café con leche sobre la mesa de madera.",
+   "start": 37.3072,
+   "end": 41.4629,
+   "file": "lines/003_Narrador_917726e1.wav"
+  },
+  {
+   "index": 4,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "Cuando me escribiste el mes pasado diciendo que volvías de forma definitiva, pensé que era una broma o que solo te quedarías hasta Navidad.",
+   "start": 42.0629,
+   "end": 50.1407,
+   "file": "lines/004_Lucía_793ed6b4.wav"
+  },
+  {
+   "index": 5,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "No, no es broma.",
+   "start": 50.7407,
+   "end": 51.9715,
+   "file": "lines/005_Mateo_4ce84b94.wav"
+  },
+  {
+   "index": 6,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "Responde Mateo, sonriendo mientras mira por la ventana hacia los árboles que ya pierden las hojas.",
+   "start": 52.5715,
+   "end": 58.1229,
+   "file": "lines/006_Narrador_724b9388.wav"
+  },
+  {
+   "index": 7,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Al principio tenía muchas dudas, la verdad. Dejar un puesto fijo en otro país no es fácil, sobre todo cuando ya tienes una rutina hecha y conoces bien el idioma y las costumbres. Pero, poco a poco, me di cuenta de que echaba de menos muchas cosas aquí. No solo a la familia o a los amigos, sino también una forma distinta de organizar mi tiempo y mi trabajo.",
+   "start": 58.7229,
+   "end": 78.1915,
+   "file": "lines/007_Mateo_6f369168.wav"
+  },
+  {
+   "index": 8,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "El narrador nota que Mateo habla con calma, pero que en sus manos, que giran despacio la cucharilla junto al plato, se percibe cierta inquietud. Lucía, en cambio, se inclina ligeramente hacia delante, atenta a cada palabra, como intentando entender qué hay detrás de esa decisión.",
+   "start": 78.7915,
+   "end": 94.5203,
+   "file": "lines/008_Narrador_61748839.wav"
+  },
+  {
+   "index": 9,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "Claro, es que desde fuera se ve todo muy bonito.",
+   "start": 95.1202,
+   "end": 97.9024,
+   "file": "lines/009_Lucía_4ab1f6ae.wav"
+  },
+  {
+   "index": 10,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "Comenta Lucía.",
+   "start": 98.5024,
+   "end": 99.8232,
+   "file": "lines/010_Narrador_dfba4956.wav"
+  },
+  {
+   "index": 11,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "En tus fotos siempre parecía que tenías una vida súper organizada, viajando los fines de semana y trabajando en proyectos internacionales. A veces, cuando estaba cansada de mis propios problemas aquí, pensaba: «Qué bien vive Mateo, sin tantas complicaciones».",
+   "start": 100.4232,
+   "end": 115.3971,
+   "file": "lines/011_Lucía_f8646647.wav"
+  },
+  {
+   "index": 12,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Ya, pero las fotos engañan mucho.",
+   "start": 115.9971,
+   "end": 118.1586,
+   "file": "lines/012_Mateo_9216a20c.wav"
+  },
+  {
+   "index": 13,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "Dice Mateo, riendo por lo bajo.",
+   "start": 118.7586,
+   "end": 120.8389,
+   "file": "lines/013_Narrador_415a1dd8.wav"
+  },
+  {
+   "index": 14,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Allí trabajaba muchísimas horas delante de una pantalla y, aunque ganaba bien, sentía que apenas tenía contacto con lo que pasaba a mi alrededor. Muchos días salía de la oficina cuando ya era de noche y apenas hablaba con nadie más que con mis compañeros de equipo. Al principio me emocionaba el ritmo rápido de la ciudad, pero después de dos años empezó a pesarme.",
+   "start": 121.4389,
+   "end": 141.4597,
+   "file": "lines/014_Mateo_f77ede6b.wav"
+  },
+  {
+   "index": 15,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "Te entiendo perfectamente.",
+   "start": 142.0597,
+   "end": 143.8864,
+   "file": "lines/015_Lucía_e646cf01.wav"
+  },
+  {
+   "index": 16,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "Dice Lucía, apoyando la barbilla en una mano.",
+   "start": 144.4864,
+   "end": 147.379,
+   "file": "lines/016_Narrador_f48674ed.wav"
+  },
+  {
+   "index": 17,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "A mí me pasó algo parecido hace un par de años, aunque sin cambiar de país. Cuando acepté el puesto actual, creía que tener más responsabilidad me iba a hacer sentir más realizada. Los primeros meses fueron intensos, aprendí un montón de cosas nuevas y conocí a gente muy capaz, pero luego llegó el cansancio. A veces siento que pasamos demasiado tiempo planificando, enviando correos y revisando informes, y muy poco tiempo observando lo que ocurre de verdad fuera de la oficina.",
+   "start": 147.979,
+   "end": 175.4565,
+   "file": "lines/017_Lucía_7799134e.wav"
+  },
+  {
+   "index": 18,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "El narrador señala que en la cafetería empieza a haber más movimiento. Un grupo de estudiantes entra riendo y busca una mesa cerca de la barra, mientras el camarero limpia la máquina del café con un chorro de vapor. Lucía y Mateo esperan unos segundos en silencio hasta que el ruido baja un poco.",
+   "start": 176.0565,
+   "end": 192.5746,
+   "file": "lines/018_Narrador_cee03c37.wav"
+  },
+  {
+   "index": 19,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "¿Y qué vas a hacer ahora?",
+   "start": 193.1746,
+   "end": 194.8136,
+   "file": "lines/019_Lucía_a7698250.wav"
+  },
+  {
+   "index": 20,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "Pregunta Lucía.",
+   "start": 195.4136,
+   "end": 196.7537,
+   "file": "lines/020_Narrador_d167eddd.wav"
+  },
+  {
+   "index": 21,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "¿Tienes ya algún proyecto en mente o vas a tomarte un tiempo para descansar y pensar?",
+   "start": 197.3537,
+   "end": 202.2584,
+   "file": "lines/021_Lucía_30fbbe6b.wav"
+  },
+  {
+   "index": 22,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Tengo un par de ideas, pero nada cerrado todavía.",
+   "start": 202.8584,
+   "end": 205.8359,
+   "file": "lines/022_Mateo_7e3e5e7a.wav"
+  },
+  {
+   "index": 23,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "Explica Mateo.",
+   "start": 206.4359,
+   "end": 207.8244,
+   "file": "lines/023_Narrador_45c3b601.wav"
+  },
+  {
+   "index": 24,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Antes de volver, hablé con un antiguo compañero de la universidad que trabaja en un centro de investigación aquí. Me dijo que están buscando personas con experiencia en análisis de datos y en proyectos de campo, sobre todo para estudiar cómo cambian los ecosistemas locales con el paso de las estaciones y con la actividad humana. Me pareció una oportunidad muy interesante porque combina el trabajo técnico con salir al exterior.",
+   "start": 208.4244,
+   "end": 233.1796,
+   "file": "lines/024_Mateo_1f483d7c.wav"
+  },
+  {
+   "index": 25,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "Suena genial, de verdad.",
+   "start": 233.7796,
+   "end": 235.4523,
+   "file": "lines/025_Lucía_42c6ac44.wav"
+  },
+  {
+   "index": 26,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "Dice Lucía con entusiasmo.",
+   "start": 236.0523,
+   "end": 237.9562,
+   "file": "lines/026_Narrador_09b8fabf.wav"
+  },
+  {
+   "index": 27,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "Además, aquí hace falta gente que quiera conectar la investigación con lo que pasa en la vida real. A veces tengo la impresión de que mucha información se queda en artículos o en reuniones muy técnicas, y no llega a las personas que toman decisiones en el día a día ni a los vecinos que viven en esos lugares.",
+   "start": 238.5562,
+   "end": 255.8543,
+   "file": "lines/027_Lucía_002013b3.wav"
+  },
+  {
+   "index": 28,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Exacto.",
+   "start": 256.4543,
+   "end": 257.3712,
+   "file": "lines/028_Mateo_426fab5b.wav"
+  },
+  {
+   "index": 29,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "Afirma Mateo, señalándola con el dedo índice.",
+   "start": 257.9712,
+   "end": 260.8007,
+   "file": "lines/029_Narrador_f3a9be6d.wav"
+  },
+  {
+   "index": 30,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Ese es uno de los puntos que más me motivan. Cuando vivía fuera, participé en un par de charlas abiertas para jóvenes y me sorprendió lo mucho que les interesaba entender cómo funcionan las cosas, siempre que se les explicara de forma clara y sin complicarlo todo con palabras imposibles. A veces creemos que la gente no se preocupa por ciertos temas, pero muchas veces el problema es que nadie se toma el tiempo de explicarlo bien.",
+   "start": 261.4007,
+   "end": 286.41,
+   "file": "lines/030_Mateo_c9907f2f.wav"
+  },
+  {
+   "index": 31,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "El narrador observa que Lucía asiente despacio, pensativa. En su expresión se mezcla el interés con un toque de escepticismo, fruto de años viendo cómo los buenos propósitos a veces chocan con la falta de recursos o de tiempo.",
+   "start": 287.01,
+   "end": 300.5143,
+   "file": "lines/031_Narrador_d66fdcf7.wav"
+  },
+  {
+   "index": 32,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "Estoy de acuerdo contigo en que la comunicación es fundamental.",
+   "start": 301.1143,
+   "end": 304.9239,
+   "file": "lines/032_Lucía_7c3f0fdb.wav"
+  },
+  {
+   "index": 33,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "Dice Lucía.",
+   "start": 305.5239,
+   "end": 306.6673,
+   "file": "lines/033_Narrador_5a5c6b34.wav"
+  },
+  {
+   "index": 34,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "pero también sé que no siempre es fácil. En mi trabajo, cuando intentamos proponer cambios o pedir que se escuche más a las comunidades locales, casi siempre nos encontramos con el mismo argumento: que no hay presupuesto suficiente, que los plazos son muy cortos o que los procedimientos son demasiado lentos. Al final, te acostumbras a avanzar poco a poco y a conformarte con pequeñas mejoras.",
+   "start": 307.2673,
+   "end": 328.5286,
+   "file": "lines/034_Lucía_977bb07f.wav"
+  },
+  {
+   "index": 35,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Sí, conozco esa sensación.",
+   "start": 329.1286,
+   "end": 331.0897,
+   "file": "lines/035_Mateo_496e1217.wav"
+  },
+  {
+   "index": 36,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "Responde Mateo.",
+   "start": 331.6897,
+   "end": 333.0777,
+   "file": "lines/036_Narrador_0bf5b9a3.wav"
+  },
+  {
+   "index": 37,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "En mi antiguo trabajo pasaba algo parecido con los informes. Pasábamos semanas preparando modelos muy detallados, discutiendo cada número y cada margen de error, y luego la decisión final se tomaba en una reunión de veinte minutos por motivos que no tenían nada que ver con los datos. Al principio me frustraba muchísimo, porque sentía que nuestro esfuerzo no servía para nada.",
+   "start": 333.6777,
+   "end": 354.6983,
+   "file": "lines/037_Mateo_2528a187.wav"
+  },
+  {
+   "index": 38,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "¿Y cómo lograste llevarlo mejor?",
+   "start": 355.2983,
+   "end": 357.4573,
+   "file": "lines/038_Lucía_da061340.wav"
+  },
+  {
+   "index": 39,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "Pregunta Lucía.",
+   "start": 358.0573,
+   "end": 359.3975,
+   "file": "lines/039_Narrador_d167eddd.wav"
+  },
+  {
+   "index": 40,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Pues cambiando un poco la perspectiva.",
+   "start": 359.9975,
+   "end": 362.3589,
+   "file": "lines/040_Mateo_39ac4af2.wav"
+  },
+  {
+   "index": 41,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "Explica Mateo.",
+   "start": 362.9589,
+   "end": 364.3474,
+   "file": "lines/041_Narrador_45c3b601.wav"
+  },
+  {
+   "index": 42,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Me di cuenta de que, aunque no puedas controlar la decisión final, sí puedes controlar la calidad de tu trabajo y la claridad con la que presentas las cosas. Si explicas bien qué sabemos, qué no sabemos y por qué existen dudas, al menos ayudas a que la conversación sea más honesta. No resuelve todos los problemas, claro, pero te quita un peso de encima.",
+   "start": 364.9474,
+   "end": 384.2184,
+   "file": "lines/042_Mateo_e94e2c37.wav"
+  },
+  {
+   "index": 43,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "El narrador describe cómo la luz de la tarde empieza a volverse más suave y dorada, filtrándose entre los edificios de enfrente. Mateo toma un sorbo de su vaso de agua y mira de nuevo a Lucía, que parece haber encontrado un punto en común en esa reflexión.",
+   "start": 384.8184,
+   "end": 399.2471,
+   "file": "lines/043_Narrador_ef0b00b5.wav"
+  },
+  {
+   "index": 44,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "Eso tiene mucho sentido.",
+   "start": 399.8471,
+   "end": 401.6045,
+   "file": "lines/044_Lucía_3947d287.wav"
+  },
+  {
+   "index": 45,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "Dice Lucía.",
+   "start": 402.2045,
+   "end": 403.3475,
+   "file": "lines/045_Narrador_5a5c6b34.wav"
+  },
+  {
+   "index": 46,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "De hecho, cuando hablo con estudiantes o con compañeros más jóvenes, siempre les digo que no se frustren si las cosas no cambian de un día para otro. A veces uno espera que un buen argumento o un buen proyecto lo solucione todo enseguida, y la realidad es más lenta y más compleja. Hay que tener paciencia y, al mismo tiempo, no perder las ganas de mejorar lo que está en tu mano.",
+   "start": 403.9475,
+   "end": 424.181,
+   "file": "lines/046_Lucía_bd14952b.wav"
+  },
+  {
+   "index": 47,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Totalmente.",
+   "start": 424.781,
+   "end": 425.8943,
+   "file": "lines/047_Mateo_41b9d4f8.wav"
+  },
+  {
+   "index": 48,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "Dice Mateo.",
+   "start": 426.4943,
+   "end": 427.6177,
+   "file": "lines/048_Narrador_d4f3912a.wav"
+  },
+  {
+   "index": 49,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Y también hay que cuidar los espacios personales. Una de las razones por las que quise volver es que allí me costaba muchísimo desconectar. Aunque cerrara el portátil, seguía pensando en tareas pendientes, en mensajes sin responder o en cosas que tenía que preparar para la semana siguiente. Aquí, aunque también tenga preocupaciones, me resulta más fácil salir a caminar, quedar con alguien sin mirar el reloj cada cinco minutos o simplemente no hacer nada durante una hora.",
+   "start": 428.2177,
+   "end": 455.5925,
+   "file": "lines/049_Mateo_71785924.wav"
+  },
+  {
+   "index": 50,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "¡Qué importante es eso!",
+   "start": 456.1925,
+   "end": 457.8262,
+   "file": "lines/050_Lucía_36b7d9d0.wav"
+  },
+  {
+   "index": 51,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "Exclama Lucía.",
+   "start": 458.4262,
+   "end": 459.7397,
+   "file": "lines/051_Narrador_a2076ccb.wav"
+  },
+  {
+   "index": 52,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "Parece una tontería, pero saber parar a tiempo es una de las cosas más difíciles cuando llevas un ritmo acelerado. Yo este verano me obligué a tomarme dos semanas completas sin revisar el correo del trabajo. Los tres primeros días estuve un poco inquieta, pensando que algo se iba a descontrolar, y al final no pasó absolutamente nada grave. Volví con la cabeza mucho más despejada.",
+   "start": 460.3397,
+   "end": 481.3597,
+   "file": "lines/052_Lucía_5436a32b.wav"
+  },
+  {
+   "index": 53,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Es que nos creemos imprescindibles.",
+   "start": 481.9597,
+   "end": 484.1959,
+   "file": "lines/053_Mateo_2a7a676c.wav"
+  },
+  {
+   "index": 54,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "Bromea Mateo.",
+   "start": 484.7959,
+   "end": 486.0588,
+   "file": "lines/054_Narrador_5863efb9.wav"
+  },
+  {
+   "index": 55,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "y casi nunca lo somos tanto. Si el sistema depende de que una sola persona esté conectada las veinticuatro horas, entonces el problema está mal planteado desde el principio.",
+   "start": 486.6588,
+   "end": 496.7926,
+   "file": "lines/055_Mateo_7348af09.wav"
+  },
+  {
+   "index": 56,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "El narrador apunta que ambos se ríen, aunque detrás de la broma hay una verdad que los dos conocen bien. Durante los últimos años, tanto Lucía como Mateo han aprendido a poner límites, a veces a base de equivocarse y sentirse agotados antes de rectificar.",
+   "start": 497.3926,
+   "end": 512.0223,
+   "file": "lines/056_Narrador_c8b5641a.wav"
+  },
+  {
+   "index": 57,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "Cambiando un poco de tema.",
+   "start": 512.6223,
+   "end": 514.4272,
+   "file": "lines/057_Lucía_4a47842d.wav"
+  },
+  {
+   "index": 58,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "Dice Lucía, apoyando los codos en la mesa.",
+   "start": 515.0272,
+   "end": 517.7768,
+   "file": "lines/058_Narrador_2a237604.wav"
+  },
+  {
+   "index": 59,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "¿cómo has encontrado la ciudad? Yo vivo aquí todo el año y a veces no noto los cambios pequeños, pero tú llevabas tres años fuera. ¿Qué te ha llamado más la atención al volver?",
+   "start": 518.3768,
+   "end": 528.1246,
+   "file": "lines/059_Lucía_6b183f3c.wav"
+  },
+  {
+   "index": 60,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Pues me han llamado la atención varias cosas.",
+   "start": 528.7246,
+   "end": 531.5523,
+   "file": "lines/060_Mateo_99ab5f49.wav"
+  },
+  {
+   "index": 61,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "Contesta Mateo, pensativo.",
+   "start": 532.1523,
+   "end": 534.1872,
+   "file": "lines/061_Narrador_c4ca98e2.wav"
+  },
+  {
+   "index": 62,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Por un lado, veo que hay más gente joven en ciertos barrios y que han abierto bastantes cafeterías, librerías y espacios culturales pequeños, lo cual me alegra mucho. Por otro lado, también noto que el tráfico y el ruido en algunas zonas han aumentado, y que encontrar un lugar tranquilo para sentarse a leer o a charlar cuesta un poco más que antes.",
+   "start": 534.7872,
+   "end": 553.4622,
+   "file": "lines/062_Mateo_40fd5ed6.wav"
+  },
+  {
+   "index": 63,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "Sí, eso es verdad.",
+   "start": 554.0622,
+   "end": 555.4245,
+   "file": "lines/063_Lucía_9e7aa1d9.wav"
+  },
+  {
+   "index": 64,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "Confirma Lucía.",
+   "start": 556.0245,
+   "end": 557.3895,
+   "file": "lines/064_Narrador_e6714445.wav"
+  },
+  {
+   "index": 65,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "La ciudad crece y cambia, y no todos los cambios son iguales. A mí me gusta que haya más vida en la calle y más oferta cultural, pero a veces echo de menos la tranquilidad que había hace unos años, sobre todo en los días laborables. Además, el precio de los alquileres se ha vuelto complicado para mucha gente, incluidos amigos míos que tienen un buen trabajo y aun así tienen que compartir piso o cambiar de barrio.",
+   "start": 557.9895,
+   "end": 581.6603,
+   "file": "lines/065_Lucía_2b80bfe3.wav"
+  },
+  {
+   "index": 66,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Eso también lo noté enseguida cuando empecé a mirar opciones para quedarme.",
+   "start": 582.2603,
+   "end": 586.5207,
+   "file": "lines/066_Mateo_80e5a221.wav"
+  },
+  {
+   "index": 67,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "Dice Mateo.",
+   "start": 587.1207,
+   "end": 588.2442,
+   "file": "lines/067_Narrador_d4f3912a.wav"
+  },
+  {
+   "index": 68,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Por suerte, de momento puedo estar unos días en casa de mis padres mientras busco algo con calma, pero me sorprendió ver lo difícil que está el mercado inmobiliario. En muchos sitios ocurre lo mismo: las ciudades atraen a gente por el trabajo o por el ambiente, pero luego cuesta mucho que la vida cotidiana sea cómoda y accesible para todos.",
+   "start": 588.8442,
+   "end": 607.8428,
+   "file": "lines/068_Mateo_fbe80a18.wav"
+  },
+  {
+   "index": 69,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "El narrador observa que el camarero se acerca a la mesa para preguntar si desean algo más. Lucía pide una infusión y Mateo niega con la cabeza, agradeciendo el gesto. Mientras esperan, la conversación se vuelve más íntima y personal.",
+   "start": 608.4428,
+   "end": 622.3422,
+   "file": "lines/069_Narrador_155d49bb.wav"
+  },
+  {
+   "index": 70,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "Oye, y en lo personal, ¿cómo estás?",
+   "start": 622.9422,
+   "end": 625.0817,
+   "file": "lines/070_Lucía_7e312561.wav"
+  },
+  {
+   "index": 71,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "Le pregunta Lucía con suavidad.",
+   "start": 625.6817,
+   "end": 627.8404,
+   "file": "lines/071_Narrador_69649b1b.wav"
+  },
+  {
+   "index": 72,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "Volver después de tanto tiempo también mueve muchas cosas por dentro. No es solo cambiar de casa o de trabajo; a veces sientes que ya no encajas exactamente igual que antes en los sitios que conocías.",
+   "start": 628.4404,
+   "end": 640.016,
+   "file": "lines/072_Lucía_5b7c9c93.wav"
+  },
+  {
+   "index": 73,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "Mateo tarda unos segundos en contestar. Mira su vaso, suspira despacio y luego levanta la vista con sinceridad.",
+   "start": 640.616,
+   "end": 647.741,
+   "file": "lines/073_Narrador_947a6cbf.wav"
+  },
+  {
+   "index": 74,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Pues, siendo honesto, es una mezcla de emociones.",
+   "start": 648.341,
+   "end": 651.1498,
+   "file": "lines/074_Mateo_0729f78e.wav"
+  },
+  {
+   "index": 75,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "Admite.",
+   "start": 651.7498,
+   "end": 652.5919,
+   "file": "lines/075_Narrador_1a56713b.wav"
+  },
+  {
+   "index": 76,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Por un lado, me siento muy bien aquí, como si hubiera recuperado una parte de mí que había dejado aparcada. Cuando hablo con personas que me conocen desde hace años, no tengo que explicar tantas cosas desde cero; hay una confianza que se nota enseguida. Pero, por otro lado, a veces me siento un poco raro, como si observara todo desde dos lugares a la vez.",
+   "start": 653.1919,
+   "end": 672.2642,
+   "file": "lines/076_Mateo_7270753e.wav"
+  },
+  {
+   "index": 77,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "¿A qué te refieres?",
+   "start": 672.8642,
+   "end": 674.1312,
+   "file": "lines/077_Lucía_e7c3ad95.wav"
+  },
+  {
+   "index": 78,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "Pregunta Lucía.",
+   "start": 674.7312,
+   "end": 676.0713,
+   "file": "lines/078_Narrador_d167eddd.wav"
+  },
+  {
+   "index": 79,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "A que he vivido experiencias que aquí no todo el mundo entiende de la misma manera, y al mismo tiempo he perdido el día a día de las personas que estaban aquí.",
+   "start": 676.6713,
+   "end": 685.289,
+   "file": "lines/079_Mateo_ef1a250f.wav"
+  },
+  {
+   "index": 80,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "Explica Mateo.",
+   "start": 685.889,
+   "end": 687.2775,
+   "file": "lines/080_Narrador_45c3b601.wav"
+  },
+  {
+   "index": 81,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "No es un problema grave, ni mucho menos, pero sí una sensación curiosa. Es como cuando lees un libro que ya conocías, pero tú has cambiado desde la última vez que lo abriste. Las palabras son las mismas, pero tú las lees de otra forma.",
+   "start": 687.8775,
+   "end": 700.9001,
+   "file": "lines/081_Mateo_8b28c962.wav"
+  },
+  {
+   "index": 82,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "Qué buena comparación.",
+   "start": 701.5001,
+   "end": 702.9992,
+   "file": "lines/082_Lucía_b7d40753.wav"
+  },
+  {
+   "index": 83,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "Dice Lucía, sonriendo con cariño.",
+   "start": 703.5992,
+   "end": 705.9702,
+   "file": "lines/083_Narrador_fa9dff49.wav"
+  },
+  {
+   "index": 84,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "A mí me pasa algo parecido cuando vuelvo a mi pueblo a visitar a mi familia. Todo está en su sitio, las calles son las mismas, las costumbres son las mismas, pero yo he crecido, he vivido otras cosas y ya no veo algunas situaciones igual que cuando tenía veinte años. Al principio me costaba explicar eso sin que sonara a que estaba criticando nada, pero con el tiempo entendí que es simplemente parte de crecer.",
+   "start": 706.5702,
+   "end": 730.1013,
+   "file": "lines/084_Lucía_fc52a3bd.wav"
+  },
+  {
+   "index": 85,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "El narrador señala que Lucía termina su frase justo cuando el camarero deja la taza de infusión sobre la mesa. El aroma suave a hierbas sube despacio entre los dos amigos, creando un momento de pausa natural.",
+   "start": 730.7013,
+   "end": 742.781,
+   "file": "lines/085_Narrador_f74bc9d0.wav"
+  },
+  {
+   "index": 86,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "¿Y tú cómo ves tu futuro cercano aquí?",
+   "start": 743.381,
+   "end": 745.9127,
+   "file": "lines/086_Mateo_ec55209f.wav"
+  },
+  {
+   "index": 87,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "Pregunta Mateo, tomando el relevo en la conversación.",
+   "start": 746.5127,
+   "end": 749.7164,
+   "file": "lines/087_Narrador_f49d3dbd.wav"
+  },
+  {
+   "index": 88,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Hace un rato comentabas que a veces te cansas de las reuniones y de la lentitud de los trámites. ¿Has pensado en buscar algo diferente o prefieres seguir donde estás?",
+   "start": 750.3164,
+   "end": 759.8462,
+   "file": "lines/088_Mateo_f751f35f.wav"
+  },
+  {
+   "index": 89,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "La verdad es que le he dado bastantes vueltas este año.",
+   "start": 760.4462,
+   "end": 763.671,
+   "file": "lines/089_Lucía_43b7061a.wav"
+  },
+  {
+   "index": 90,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "Responde Lucía, removiendo la infusión con cuidado.",
+   "start": 764.271,
+   "end": 767.4639,
+   "file": "lines/090_Narrador_ffc4f976.wav"
+  },
+  {
+   "index": 91,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "Por una parte, me gusta mucho el equipo con el que trabajo y siento que hemos construido algo sólido. Además, me da cierta seguridad tener estabilidad, sobre todo cuando ves que alrededor hay tanta incertidumbre. Por otra parte, a veces siento que me gustaría tener más libertad para probar ideas nuevas sin tener que pedir permiso cinco veces.",
+   "start": 768.0639,
+   "end": 786.9616,
+   "file": "lines/091_Lucía_44388f55.wav"
+  },
+  {
+   "index": 92,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Es un equilibrio difícil.",
+   "start": 787.5616,
+   "end": 789.2789,
+   "file": "lines/092_Mateo_4585c00f.wav"
+  },
+  {
+   "index": 93,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "Dice Mateo.",
+   "start": 789.8789,
+   "end": 791.0023,
+   "file": "lines/093_Narrador_d4f3912a.wav"
+  },
+  {
+   "index": 94,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Si cambias demasiado rápido, puedes perder estabilidad o empezar de cero en un sitio donde todavía no conoces las reglas. Si te quedas demasiado tiempo por comodidad o por miedo, corres el riesgo de aburrirte o de sentir que estás desaprovechando energía.",
+   "start": 791.6023,
+   "end": 806.3983,
+   "file": "lines/094_Mateo_d7e011c5.wav"
+  },
+  {
+   "index": 95,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "Exactamente.",
+   "start": 806.9983,
+   "end": 808.1652,
+   "file": "lines/095_Lucía_133f872b.wav"
+  },
+  {
+   "index": 96,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "Coincide Lucía.",
+   "start": 808.7652,
+   "end": 810.2012,
+   "file": "lines/096_Narrador_bfd5def8.wav"
+  },
+  {
+   "index": 97,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "Por eso intento no tomar decisiones impulsivas, pero tampoco dejar que el cansancio me bloquee. Este otoño, por ejemplo, empecé a colaborar de forma puntual en un proyecto educativo fuera de mi horario habitual. Son solo unas horas a la semana, pero me da mucha energía porque veo resultados directos y conozco a gente con otras inquietudes.",
+   "start": 810.8012,
+   "end": 830.0272,
+   "file": "lines/097_Lucía_8ccc1749.wav"
+  },
+  {
+   "index": 98,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Eso suena muy sano.",
+   "start": 830.6272,
+   "end": 832.1902,
+   "file": "lines/098_Mateo_4fefbe24.wav"
+  },
+  {
+   "index": 99,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "Comenta Mateo.",
+   "start": 832.7902,
+   "end": 834.0777,
+   "file": "lines/099_Narrador_6dd40133.wav"
+  },
+  {
+   "index": 100,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "A veces no hace falta dar un salto gigante de un día para otro; a veces basta con abrir una pequeña ventana nueva para respirar mejor y recordar por qué te interesan ciertas cosas.",
+   "start": 834.6777,
+   "end": 845.5079,
+   "file": "lines/100_Mateo_3755427d.wav"
+  },
+  {
+   "index": 101,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "El narrador observa que ambos parecen haber encontrado un ritmo cómodo en la charla. Ya no hay prisa ni necesidad de convencer al otro; simplemente comparten reflexiones, dudas y aprendizajes que han acumulado en silencio durante estos últimos años.",
+   "start": 846.1079,
+   "end": 860.3815,
+   "file": "lines/101_Narrador_6382d3af.wav"
+  },
+  {
+   "index": 102,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "Además, creo que cuando uno tiene más claro lo que valora, dice que sí y que no con mucha más facilidad.",
+   "start": 860.9815,
+   "end": 866.7866,
+   "file": "lines/102_Lucía_d809a37d.wav"
+  },
+  {
+   "index": 103,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "Añade Lucía.",
+   "start": 867.3866,
+   "end": 868.6219,
+   "file": "lines/103_Narrador_b42f19bb.wav"
+  },
+  {
+   "index": 104,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "Antes me costaba muchísimo rechazar planes o tareas extra porque no quería quedar mal o decepcionar a nadie. Ahora me doy cuenta de que decir que no a algo que no aporta nada o que me supera no es ser egoísta, sino ser realista con mis límites.",
+   "start": 869.2219,
+   "end": 883.4456,
+   "file": "lines/104_Lucía_8434176e.wav"
+  },
+  {
+   "index": 105,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Me alegra mucho oírte decir eso.",
+   "start": 884.0456,
+   "end": 886.3019,
+   "file": "lines/105_Mateo_2cae3149.wav"
+  },
+  {
+   "index": 106,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "Responde Mateo.",
+   "start": 886.9019,
+   "end": 888.2899,
+   "file": "lines/106_Narrador_0bf5b9a3.wav"
+  },
+  {
+   "index": 107,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Recuerdo que hace unos años te pasabas el día diciendo que sí a todo y luego llegabas a los fines de semana agotada, sin ganas ni de salir de casa. A mí me pasaba algo parecido cuando quería demostrar que podía con todo en el trabajo. Con los años aprendes que hacer menos cosas, pero hacerlas bien y con calma, suele dar mejores resultados.",
+   "start": 888.8899,
+   "end": 908.187,
+   "file": "lines/107_Mateo_be25c39b.wav"
+  },
+  {
+   "index": 108,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "Totalmente.",
+   "start": 908.787,
+   "end": 909.817,
+   "file": "lines/108_Lucía_13cf4740.wav"
+  },
+  {
+   "index": 109,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "Dice Lucía.",
+   "start": 910.417,
+   "end": 911.5602,
+   "file": "lines/109_Narrador_5a5c6b34.wav"
+  },
+  {
+   "index": 110,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "Y también se disfruta más del proceso. Cuando vas siempre corriendo, ni siquiera te das cuenta de lo que estás consiguiendo. Solo miras lo que te falta por hacer.",
+   "start": 912.1602,
+   "end": 921.1178,
+   "file": "lines/110_Lucía_1348838f.wav"
+  },
+  {
+   "index": 111,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "El narrador nota que la tarde avanza deprisa y que fuera ya empieza a oscurecer. Las luces de la calle se encienden una a una y reflejan un brillo cálido en el cristal de la cafetería. Lucía mira brevemente su reloj de pulsera, aunque no hace ademán de marcharse todavía.",
+   "start": 921.7178,
+   "end": 937.1691,
+   "file": "lines/111_Narrador_ca6f609e.wav"
+  },
+  {
+   "index": 112,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "Bueno, y si todo sale bien con ese proyecto de investigación.",
+   "start": 937.7691,
+   "end": 941.3278,
+   "file": "lines/112_Lucía_a5ca8ac6.wav"
+  },
+  {
+   "index": 113,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "Dice Lucía.",
+   "start": 941.9278,
+   "end": 943.0707,
+   "file": "lines/113_Narrador_5a5c6b34.wav"
+  },
+  {
+   "index": 114,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "¿qué es lo que más te gustaría lograr el próximo año?",
+   "start": 943.6707,
+   "end": 946.7754,
+   "file": "lines/114_Lucía_0a946d6a.wav"
+  },
+  {
+   "index": 115,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "A nivel profesional, me gustaría formar parte de un equipo donde se valore tanto el rigor como la cercanía.",
+   "start": 947.3754,
+   "end": 953.5585,
+   "file": "lines/115_Mateo_ed383e3b.wav"
+  },
+  {
+   "index": 116,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "Responde Mateo.",
+   "start": 954.1585,
+   "end": 955.5461,
+   "file": "lines/116_Narrador_0bf5b9a3.wav"
+  },
+  {
+   "index": 117,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Quiero hacer un trabajo serio, bien fundamentado, pero que también sirva para entender mejor lo que ocurre en nuestro entorno y para dialogar con otras personas. Y a nivel personal, quiero mantener esta calma que siento ahora, leer más, pasar tiempo con la gente que me importa y no volver a caer en esa trampa de vivir solo para trabajar.",
+   "start": 956.1461,
+   "end": 974.3695,
+   "file": "lines/117_Mateo_3faab43c.wav"
+  },
+  {
+   "index": 118,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "Suena a un buen plan.",
+   "start": 974.9695,
+   "end": 976.4933,
+   "file": "lines/118_Lucía_d8574dcc.wav"
+  },
+  {
+   "index": 119,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "Dice Lucía, levantando su taza como si brindara.",
+   "start": 977.0933,
+   "end": 980.3622,
+   "file": "lines/119_Narrador_4c79f150.wav"
+  },
+  {
+   "index": 120,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "Ningún plan sale perfecto al cien por cien, claro, pero tener una dirección clara ayuda muchísimo cuando llegan días difíciles.",
+   "start": 980.9622,
+   "end": 988.4615,
+   "file": "lines/120_Lucía_52c2647d.wav"
+  },
+  {
+   "index": 121,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Sin duda.",
+   "start": 989.0615,
+   "end": 989.9957,
+   "file": "lines/121_Mateo_3e89c7c9.wav"
+  },
+  {
+   "index": 122,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "Responde Mateo, chocando suavemente su vaso de agua contra la taza de Lucía.",
+   "start": 990.5957,
+   "end": 995.176,
+   "file": "lines/122_Narrador_546e62e8.wav"
+  },
+  {
+   "index": 123,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "¿Y tú qué pides para el próximo año?",
+   "start": 995.776,
+   "end": 998.0624,
+   "file": "lines/123_Mateo_e7cd51d7.wav"
+  },
+  {
+   "index": 124,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "Yo pido mantener la curiosidad.",
+   "start": 998.6624,
+   "end": 1000.8522,
+   "file": "lines/124_Lucía_9fe5ecca.wav"
+  },
+  {
+   "index": 125,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "Dice Lucía, sonriendo.",
+   "start": 1001.4522,
+   "end": 1003.1377,
+   "file": "lines/125_Narrador_1aa21e59.wav"
+  },
+  {
+   "index": 126,
+   "speaker": "Lucía",
+   "voice": "ef_dora",
+   "text": "Mientras siga haciéndome preguntas, escuchando a los demás y buscando maneras de mejorar lo que hago, sé que no me voy a quedar estancada. Y, por supuesto, seguir teniendo tardes como esta para charlar sin prisas.",
+   "start": 1003.7377,
+   "end": 1015.7637,
+   "file": "lines/126_Lucía_e49e0af7.wav"
+  },
+  {
+   "index": 127,
+   "speaker": "Narrador",
+   "voice": "em_santa",
+   "text": "El narrador concluye su observación viendo cómo Lucía y Mateo continúan conversando, ya con menos prisa y con una sensación compartida de claridad. Aunque ambos saben que los retos cotidianos seguirán ahí —el trabajo, los cambios de la ciudad, las dudas de vez en cuando—, el encuentro ha servido para recordarles lo importante que es detenerse, escuchar y construir una vida que tenga sentido para cada uno.",
+   "start": 1016.3637,
+   "end": 1039.9937,
+   "file": "lines/127_Narrador_5e35a6ec.wav"
+  }
+ ]
+}

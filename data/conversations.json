@@ -1,0 +1,57 @@
+[
+ {
+  "id": "01_El_arte_de_desconectar",
+  "number": "01",
+  "title": "El arte de desconectar",
+  "speakers": [
+   "Lucía",
+   "Mateo"
+  ],
+  "duration": 686.23,
+  "lines": 52,
+  "timing": "audio/01_El_arte_de_desconectar/01_El_arte_de_desconectar_timing.json",
+  "video": "video/01_El_arte_de_desconectar.mp4",
+  "audio": "audio/01_El_arte_de_desconectar/01_El_arte_de_desconectar.mp3",
+  "script": "script/01_El_arte_de_desconectar.md",
+  "translation": "data/translations/01_El_arte_de_desconectar.json",
+  "video_offset": 3.5,
+  "title_en": "The art of disconnecting"
+ },
+ {
+  "id": "02_El_arte_de_viajar_sin_prisa",
+  "number": "02",
+  "title": "El arte de viajar sin prisa",
+  "speakers": [
+   "Sofía",
+   "Mateo"
+  ],
+  "duration": 770.88,
+  "lines": 62,
+  "timing": "audio/02_El_arte_de_viajar_sin_prisa/02_El_arte_de_viajar_sin_prisa_timing.json",
+  "video": "video/02_El_arte_de_viajar_sin_prisa.mp4",
+  "audio": "audio/02_El_arte_de_viajar_sin_prisa/02_El_arte_de_viajar_sin_prisa.mp3",
+  "script": "script/02_El_arte_de_viajar_sin_prisa.md",
+  "translation": "data/translations/02_El_arte_de_viajar_sin_prisa.json",
+  "video_offset": 3.5,
+  "title_en": "The art of travelling without hurrying"
+ },
+ {
+  "id": "03_El_regreso_a_la_ciudad",
+  "number": "03",
+  "title": "El regreso a la ciudad: cambios en la vida cotidiana y en el trabajo",
+  "speakers": [
+   "Narrador",
+   "Lucía",
+   "Mateo"
+  ],
+  "duration": 1040.59,
+  "lines": 127,
+  "timing": "audio/03_El_regreso_a_la_ciudad/03_El_regreso_a_la_ciudad_timing.json",
+  "video": "video/03_El_regreso_a_la_ciudad.mp4",
+  "audio": "audio/03_El_regreso_a_la_ciudad/03_El_regreso_a_la_ciudad.mp3",
+  "script": "script/03_El_regreso_a_la_ciudad.md",
+  "translation": "data/translations/03_El_regreso_a_la_ciudad.json",
+  "video_offset": 3.5,
+  "title_en": "The return to the city"
+ }
+]

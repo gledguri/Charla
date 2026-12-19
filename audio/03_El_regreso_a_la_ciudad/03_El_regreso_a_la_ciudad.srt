@@ -1,0 +1,507 @@
+1
+00:00:00,600 --> 00:00:33,272
+Narrador: El narrador observa a dos amigos, Lucía y Mateo, sentados en una cafetería cerca del río en una tarde fresca de otoño. Hace tres años que Mateo se mudó al extranjero para estudiar y trabajar, mientras que Lucía se quedó en su ciudad natal y empezó a desarrollar su carrera profesional. Durante casi dos horas, conversan sobre cómo ha cambiado su manera de vivir, trabajar y relacionarse con el entorno. El narrador interviene de vez en cuando para describir el ambiente, los gestos de los personajes y las pequeñas tensiones o acuerdos que surgen entre ellos.
+
+2
+00:00:33,872 --> 00:00:36,707
+Lucía: ¡No me puedo creer que ya lleves aquí dos semanas!
+
+3
+00:00:37,307 --> 00:00:41,463
+Narrador: Dice Lucía, dejando su taza de café con leche sobre la mesa de madera.
+
+4
+00:00:42,063 --> 00:00:50,141
+Lucía: Cuando me escribiste el mes pasado diciendo que volvías de forma definitiva, pensé que era una broma o que solo te quedarías hasta Navidad.
+
+5
+00:00:50,741 --> 00:00:51,972
+Mateo: No, no es broma.
+
+6
+00:00:52,572 --> 00:00:58,123
+Narrador: Responde Mateo, sonriendo mientras mira por la ventana hacia los árboles que ya pierden las hojas.
+
+7
+00:00:58,723 --> 00:01:18,191
+Mateo: Al principio tenía muchas dudas, la verdad. Dejar un puesto fijo en otro país no es fácil, sobre todo cuando ya tienes una rutina hecha y conoces bien el idioma y las costumbres. Pero, poco a poco, me di cuenta de que echaba de menos muchas cosas aquí. No solo a la familia o a los amigos, sino también una forma distinta de organizar mi tiempo y mi trabajo.
+
+8
+00:01:18,791 --> 00:01:34,520
+Narrador: El narrador nota que Mateo habla con calma, pero que en sus manos, que giran despacio la cucharilla junto al plato, se percibe cierta inquietud. Lucía, en cambio, se inclina ligeramente hacia delante, atenta a cada palabra, como intentando entender qué hay detrás de esa decisión.
+
+9
+00:01:35,120 --> 00:01:37,902
+Lucía: Claro, es que desde fuera se ve todo muy bonito.
+
+10
+00:01:38,502 --> 00:01:39,823
+Narrador: Comenta Lucía.
+
+11
+00:01:40,423 --> 00:01:55,397
+Lucía: En tus fotos siempre parecía que tenías una vida súper organizada, viajando los fines de semana y trabajando en proyectos internacionales. A veces, cuando estaba cansada de mis propios problemas aquí, pensaba: «Qué bien vive Mateo, sin tantas complicaciones».
+
+12
+00:01:55,997 --> 00:01:58,159
+Mateo: Ya, pero las fotos engañan mucho.
+
+13
+00:01:58,759 --> 00:02:00,839
+Narrador: Dice Mateo, riendo por lo bajo.
+
+14
+00:02:01,439 --> 00:02:21,460
+Mateo: Allí trabajaba muchísimas horas delante de una pantalla y, aunque ganaba bien, sentía que apenas tenía contacto con lo que pasaba a mi alrededor. Muchos días salía de la oficina cuando ya era de noche y apenas hablaba con nadie más que con mis compañeros de equipo. Al principio me emocionaba el ritmo rápido de la ciudad, pero después de dos años empezó a pesarme.
+
+15
+00:02:22,060 --> 00:02:23,886
+Lucía: Te entiendo perfectamente.
+
+16
+00:02:24,486 --> 00:02:27,379
+Narrador: Dice Lucía, apoyando la barbilla en una mano.
+
+17
+00:02:27,979 --> 00:02:55,456
+Lucía: A mí me pasó algo parecido hace un par de años, aunque sin cambiar de país. Cuando acepté el puesto actual, creía que tener más responsabilidad me iba a hacer sentir más realizada. Los primeros meses fueron intensos, aprendí un montón de cosas nuevas y conocí a gente muy capaz, pero luego llegó el cansancio. A veces siento que pasamos demasiado tiempo planificando, enviando correos y revisando informes, y muy poco tiempo observando lo que ocurre de verdad fuera de la oficina.
+
+18
+00:02:56,056 --> 00:03:12,575
+Narrador: El narrador señala que en la cafetería empieza a haber más movimiento. Un grupo de estudiantes entra riendo y busca una mesa cerca de la barra, mientras el camarero limpia la máquina del café con un chorro de vapor. Lucía y Mateo esperan unos segundos en silencio hasta que el ruido baja un poco.
+
+19
+00:03:13,175 --> 00:03:14,814
+Lucía: ¿Y qué vas a hacer ahora?
+
+20
+00:03:15,414 --> 00:03:16,754
+Narrador: Pregunta Lucía.
+
+21
+00:03:17,354 --> 00:03:22,258
+Lucía: ¿Tienes ya algún proyecto en mente o vas a tomarte un tiempo para descansar y pensar?
+
+22
+00:03:22,858 --> 00:03:25,836
+Mateo: Tengo un par de ideas, pero nada cerrado todavía.
+
+23
+00:03:26,436 --> 00:03:27,824
+Narrador: Explica Mateo.
+
+24
+00:03:28,424 --> 00:03:53,180
+Mateo: Antes de volver, hablé con un antiguo compañero de la universidad que trabaja en un centro de investigación aquí. Me dijo que están buscando personas con experiencia en análisis de datos y en proyectos de campo, sobre todo para estudiar cómo cambian los ecosistemas locales con el paso de las estaciones y con la actividad humana. Me pareció una oportunidad muy interesante porque combina el trabajo técnico con salir al exterior.
+
+25
+00:03:53,780 --> 00:03:55,452
+Lucía: Suena genial, de verdad.
+
+26
+00:03:56,052 --> 00:03:57,956
+Narrador: Dice Lucía con entusiasmo.
+
+27
+00:03:58,556 --> 00:04:15,854
+Lucía: Además, aquí hace falta gente que quiera conectar la investigación con lo que pasa en la vida real. A veces tengo la impresión de que mucha información se queda en artículos o en reuniones muy técnicas, y no llega a las personas que toman decisiones en el día a día ni a los vecinos que viven en esos lugares.
+
+28
+00:04:16,454 --> 00:04:17,371
+Mateo: Exacto.
+
+29
+00:04:17,971 --> 00:04:20,801
+Narrador: Afirma Mateo, señalándola con el dedo índice.
+
+30
+00:04:21,401 --> 00:04:46,410
+Mateo: Ese es uno de los puntos que más me motivan. Cuando vivía fuera, participé en un par de charlas abiertas para jóvenes y me sorprendió lo mucho que les interesaba entender cómo funcionan las cosas, siempre que se les explicara de forma clara y sin complicarlo todo con palabras imposibles. A veces creemos que la gente no se preocupa por ciertos temas, pero muchas veces el problema es que nadie se toma el tiempo de explicarlo bien.
+
+31
+00:04:47,010 --> 00:05:00,514
+Narrador: El narrador observa que Lucía asiente despacio, pensativa. En su expresión se mezcla el interés con un toque de escepticismo, fruto de años viendo cómo los buenos propósitos a veces chocan con la falta de recursos o de tiempo.
+
+32
+00:05:01,114 --> 00:05:04,924
+Lucía: Estoy de acuerdo contigo en que la comunicación es fundamental.
+
+33
+00:05:05,524 --> 00:05:06,667
+Narrador: Dice Lucía.
+
+34
+00:05:07,267 --> 00:05:28,529
+Lucía: pero también sé que no siempre es fácil. En mi trabajo, cuando intentamos proponer cambios o pedir que se escuche más a las comunidades locales, casi siempre nos encontramos con el mismo argumento: que no hay presupuesto suficiente, que los plazos son muy cortos o que los procedimientos son demasiado lentos. Al final, te acostumbras a avanzar poco a poco y a conformarte con pequeñas mejoras.
+
+35
+00:05:29,129 --> 00:05:31,090
+Mateo: Sí, conozco esa sensación.
+
+36
+00:05:31,690 --> 00:05:33,078
+Narrador: Responde Mateo.
+
+37
+00:05:33,678 --> 00:05:54,698
+Mateo: En mi antiguo trabajo pasaba algo parecido con los informes. Pasábamos semanas preparando modelos muy detallados, discutiendo cada número y cada margen de error, y luego la decisión final se tomaba en una reunión de veinte minutos por motivos que no tenían nada que ver con los datos. Al principio me frustraba muchísimo, porque sentía que nuestro esfuerzo no servía para nada.
+
+38
+00:05:55,298 --> 00:05:57,457
+Lucía: ¿Y cómo lograste llevarlo mejor?
+
+39
+00:05:58,057 --> 00:05:59,398
+Narrador: Pregunta Lucía.
+
+40
+00:05:59,997 --> 00:06:02,359
+Mateo: Pues cambiando un poco la perspectiva.
+
+41
+00:06:02,959 --> 00:06:04,347
+Narrador: Explica Mateo.
+
+42
+00:06:04,947 --> 00:06:24,218
+Mateo: Me di cuenta de que, aunque no puedas controlar la decisión final, sí puedes controlar la calidad de tu trabajo y la claridad con la que presentas las cosas. Si explicas bien qué sabemos, qué no sabemos y por qué existen dudas, al menos ayudas a que la conversación sea más honesta. No resuelve todos los problemas, claro, pero te quita un peso de encima.
+
+43
+00:06:24,818 --> 00:06:39,247
+Narrador: El narrador describe cómo la luz de la tarde empieza a volverse más suave y dorada, filtrándose entre los edificios de enfrente. Mateo toma un sorbo de su vaso de agua y mira de nuevo a Lucía, que parece haber encontrado un punto en común en esa reflexión.
+
+44
+00:06:39,847 --> 00:06:41,605
+Lucía: Eso tiene mucho sentido.
+
+45
+00:06:42,205 --> 00:06:43,347
+Narrador: Dice Lucía.
+
+46
+00:06:43,947 --> 00:07:04,181
+Lucía: De hecho, cuando hablo con estudiantes o con compañeros más jóvenes, siempre les digo que no se frustren si las cosas no cambian de un día para otro. A veces uno espera que un buen argumento o un buen proyecto lo solucione todo enseguida, y la realidad es más lenta y más compleja. Hay que tener paciencia y, al mismo tiempo, no perder las ganas de mejorar lo que está en tu mano.
+
+47
+00:07:04,781 --> 00:07:05,894
+Mateo: Totalmente.
+
+48
+00:07:06,494 --> 00:07:07,618
+Narrador: Dice Mateo.
+
+49
+00:07:08,218 --> 00:07:35,592
+Mateo: Y también hay que cuidar los espacios personales. Una de las razones por las que quise volver es que allí me costaba muchísimo desconectar. Aunque cerrara el portátil, seguía pensando en tareas pendientes, en mensajes sin responder o en cosas que tenía que preparar para la semana siguiente. Aquí, aunque también tenga preocupaciones, me resulta más fácil salir a caminar, quedar con alguien sin mirar el reloj cada cinco minutos o simplemente no hacer nada durante una hora.
+
+50
+00:07:36,192 --> 00:07:37,826
+Lucía: ¡Qué importante es eso!
+
+51
+00:07:38,426 --> 00:07:39,740
+Narrador: Exclama Lucía.
+
+52
+00:07:40,340 --> 00:08:01,360
+Lucía: Parece una tontería, pero saber parar a tiempo es una de las cosas más difíciles cuando llevas un ritmo acelerado. Yo este verano me obligué a tomarme dos semanas completas sin revisar el correo del trabajo. Los tres primeros días estuve un poco inquieta, pensando que algo se iba a descontrolar, y al final no pasó absolutamente nada grave. Volví con la cabeza mucho más despejada.
+
+53
+00:08:01,960 --> 00:08:04,196
+Mateo: Es que nos creemos imprescindibles.
+
+54
+00:08:04,796 --> 00:08:06,059
+Narrador: Bromea Mateo.
+
+55
+00:08:06,659 --> 00:08:16,793
+Mateo: y casi nunca lo somos tanto. Si el sistema depende de que una sola persona esté conectada las veinticuatro horas, entonces el problema está mal planteado desde el principio.
+
+56
+00:08:17,393 --> 00:08:32,022
+Narrador: El narrador apunta que ambos se ríen, aunque detrás de la broma hay una verdad que los dos conocen bien. Durante los últimos años, tanto Lucía como Mateo han aprendido a poner límites, a veces a base de equivocarse y sentirse agotados antes de rectificar.
+
+57
+00:08:32,622 --> 00:08:34,427
+Lucía: Cambiando un poco de tema.
+
+58
+00:08:35,027 --> 00:08:37,777
+Narrador: Dice Lucía, apoyando los codos en la mesa.
+
+59
+00:08:38,377 --> 00:08:48,125
+Lucía: ¿cómo has encontrado la ciudad? Yo vivo aquí todo el año y a veces no noto los cambios pequeños, pero tú llevabas tres años fuera. ¿Qué te ha llamado más la atención al volver?
+
+60
+00:08:48,725 --> 00:08:51,552
+Mateo: Pues me han llamado la atención varias cosas.
+
+61
+00:08:52,152 --> 00:08:54,187
+Narrador: Contesta Mateo, pensativo.
+
+62
+00:08:54,787 --> 00:09:13,462
+Mateo: Por un lado, veo que hay más gente joven en ciertos barrios y que han abierto bastantes cafeterías, librerías y espacios culturales pequeños, lo cual me alegra mucho. Por otro lado, también noto que el tráfico y el ruido en algunas zonas han aumentado, y que encontrar un lugar tranquilo para sentarse a leer o a charlar cuesta un poco más que antes.
+
+63
+00:09:14,062 --> 00:09:15,424
+Lucía: Sí, eso es verdad.
+
+64
+00:09:16,024 --> 00:09:17,389
+Narrador: Confirma Lucía.
+
+65
+00:09:17,989 --> 00:09:41,660
+Lucía: La ciudad crece y cambia, y no todos los cambios son iguales. A mí me gusta que haya más vida en la calle y más oferta cultural, pero a veces echo de menos la tranquilidad que había hace unos años, sobre todo en los días laborables. Además, el precio de los alquileres se ha vuelto complicado para mucha gente, incluidos amigos míos que tienen un buen trabajo y aun así tienen que compartir piso o cambiar de barrio.
+
+66
+00:09:42,260 --> 00:09:46,521
+Mateo: Eso también lo noté enseguida cuando empecé a mirar opciones para quedarme.
+
+67
+00:09:47,121 --> 00:09:48,244
+Narrador: Dice Mateo.
+
+68
+00:09:48,844 --> 00:10:07,843
+Mateo: Por suerte, de momento puedo estar unos días en casa de mis padres mientras busco algo con calma, pero me sorprendió ver lo difícil que está el mercado inmobiliario. En muchos sitios ocurre lo mismo: las ciudades atraen a gente por el trabajo o por el ambiente, pero luego cuesta mucho que la vida cotidiana sea cómoda y accesible para todos.
+
+69
+00:10:08,443 --> 00:10:22,342
+Narrador: El narrador observa que el camarero se acerca a la mesa para preguntar si desean algo más. Lucía pide una infusión y Mateo niega con la cabeza, agradeciendo el gesto. Mientras esperan, la conversación se vuelve más íntima y personal.
+
+70
+00:10:22,942 --> 00:10:25,082
+Lucía: Oye, y en lo personal, ¿cómo estás?
+
+71
+00:10:25,682 --> 00:10:27,840
+Narrador: Le pregunta Lucía con suavidad.
+
+72
+00:10:28,440 --> 00:10:40,016
+Lucía: Volver después de tanto tiempo también mueve muchas cosas por dentro. No es solo cambiar de casa o de trabajo; a veces sientes que ya no encajas exactamente igual que antes en los sitios que conocías.
+
+73
+00:10:40,616 --> 00:10:47,741
+Narrador: Mateo tarda unos segundos en contestar. Mira su vaso, suspira despacio y luego levanta la vista con sinceridad.
+
+74
+00:10:48,341 --> 00:10:51,150
+Mateo: Pues, siendo honesto, es una mezcla de emociones.
+
+75
+00:10:51,750 --> 00:10:52,592
+Narrador: Admite.
+
+76
+00:10:53,192 --> 00:11:12,264
+Mateo: Por un lado, me siento muy bien aquí, como si hubiera recuperado una parte de mí que había dejado aparcada. Cuando hablo con personas que me conocen desde hace años, no tengo que explicar tantas cosas desde cero; hay una confianza que se nota enseguida. Pero, por otro lado, a veces me siento un poco raro, como si observara todo desde dos lugares a la vez.
+
+77
+00:11:12,864 --> 00:11:14,131
+Lucía: ¿A qué te refieres?
+
+78
+00:11:14,731 --> 00:11:16,071
+Narrador: Pregunta Lucía.
+
+79
+00:11:16,671 --> 00:11:25,289
+Mateo: A que he vivido experiencias que aquí no todo el mundo entiende de la misma manera, y al mismo tiempo he perdido el día a día de las personas que estaban aquí.
+
+80
+00:11:25,889 --> 00:11:27,278
+Narrador: Explica Mateo.
+
+81
+00:11:27,878 --> 00:11:40,900
+Mateo: No es un problema grave, ni mucho menos, pero sí una sensación curiosa. Es como cuando lees un libro que ya conocías, pero tú has cambiado desde la última vez que lo abriste. Las palabras son las mismas, pero tú las lees de otra forma.
+
+82
+00:11:41,500 --> 00:11:42,999
+Lucía: Qué buena comparación.
+
+83
+00:11:43,599 --> 00:11:45,970
+Narrador: Dice Lucía, sonriendo con cariño.
+
+84
+00:11:46,570 --> 00:12:10,101
+Lucía: A mí me pasa algo parecido cuando vuelvo a mi pueblo a visitar a mi familia. Todo está en su sitio, las calles son las mismas, las costumbres son las mismas, pero yo he crecido, he vivido otras cosas y ya no veo algunas situaciones igual que cuando tenía veinte años. Al principio me costaba explicar eso sin que sonara a que estaba criticando nada, pero con el tiempo entendí que es simplemente parte de crecer.
+
+85
+00:12:10,701 --> 00:12:22,781
+Narrador: El narrador señala que Lucía termina su frase justo cuando el camarero deja la taza de infusión sobre la mesa. El aroma suave a hierbas sube despacio entre los dos amigos, creando un momento de pausa natural.
+
+86
+00:12:23,381 --> 00:12:25,913
+Mateo: ¿Y tú cómo ves tu futuro cercano aquí?
+
+87
+00:12:26,513 --> 00:12:29,716
+Narrador: Pregunta Mateo, tomando el relevo en la conversación.
+
+88
+00:12:30,316 --> 00:12:39,846
+Mateo: Hace un rato comentabas que a veces te cansas de las reuniones y de la lentitud de los trámites. ¿Has pensado en buscar algo diferente o prefieres seguir donde estás?
+
+89
+00:12:40,446 --> 00:12:43,671
+Lucía: La verdad es que le he dado bastantes vueltas este año.
+
+90
+00:12:44,271 --> 00:12:47,464
+Narrador: Responde Lucía, removiendo la infusión con cuidado.
+
+91
+00:12:48,064 --> 00:13:06,962
+Lucía: Por una parte, me gusta mucho el equipo con el que trabajo y siento que hemos construido algo sólido. Además, me da cierta seguridad tener estabilidad, sobre todo cuando ves que alrededor hay tanta incertidumbre. Por otra parte, a veces siento que me gustaría tener más libertad para probar ideas nuevas sin tener que pedir permiso cinco veces.
+
+92
+00:13:07,562 --> 00:13:09,279
+Mateo: Es un equilibrio difícil.
+
+93
+00:13:09,879 --> 00:13:11,002
+Narrador: Dice Mateo.
+
+94
+00:13:11,602 --> 00:13:26,398
+Mateo: Si cambias demasiado rápido, puedes perder estabilidad o empezar de cero en un sitio donde todavía no conoces las reglas. Si te quedas demasiado tiempo por comodidad o por miedo, corres el riesgo de aburrirte o de sentir que estás desaprovechando energía.
+
+95
+00:13:26,998 --> 00:13:28,165
+Lucía: Exactamente.
+
+96
+00:13:28,765 --> 00:13:30,201
+Narrador: Coincide Lucía.
+
+97
+00:13:30,801 --> 00:13:50,027
+Lucía: Por eso intento no tomar decisiones impulsivas, pero tampoco dejar que el cansancio me bloquee. Este otoño, por ejemplo, empecé a colaborar de forma puntual en un proyecto educativo fuera de mi horario habitual. Son solo unas horas a la semana, pero me da mucha energía porque veo resultados directos y conozco a gente con otras inquietudes.
+
+98
+00:13:50,627 --> 00:13:52,190
+Mateo: Eso suena muy sano.
+
+99
+00:13:52,790 --> 00:13:54,078
+Narrador: Comenta Mateo.
+
+100
+00:13:54,678 --> 00:14:05,508
+Mateo: A veces no hace falta dar un salto gigante de un día para otro; a veces basta con abrir una pequeña ventana nueva para respirar mejor y recordar por qué te interesan ciertas cosas.
+
+101
+00:14:06,108 --> 00:14:20,382
+Narrador: El narrador observa que ambos parecen haber encontrado un ritmo cómodo en la charla. Ya no hay prisa ni necesidad de convencer al otro; simplemente comparten reflexiones, dudas y aprendizajes que han acumulado en silencio durante estos últimos años.
+
+102
+00:14:20,982 --> 00:14:26,787
+Lucía: Además, creo que cuando uno tiene más claro lo que valora, dice que sí y que no con mucha más facilidad.
+
+103
+00:14:27,387 --> 00:14:28,622
+Narrador: Añade Lucía.
+
+104
+00:14:29,222 --> 00:14:43,446
+Lucía: Antes me costaba muchísimo rechazar planes o tareas extra porque no quería quedar mal o decepcionar a nadie. Ahora me doy cuenta de que decir que no a algo que no aporta nada o que me supera no es ser egoísta, sino ser realista con mis límites.
+
+105
+00:14:44,046 --> 00:14:46,302
+Mateo: Me alegra mucho oírte decir eso.
+
+106
+00:14:46,902 --> 00:14:48,290
+Narrador: Responde Mateo.
+
+107
+00:14:48,890 --> 00:15:08,187
+Mateo: Recuerdo que hace unos años te pasabas el día diciendo que sí a todo y luego llegabas a los fines de semana agotada, sin ganas ni de salir de casa. A mí me pasaba algo parecido cuando quería demostrar que podía con todo en el trabajo. Con los años aprendes que hacer menos cosas, pero hacerlas bien y con calma, suele dar mejores resultados.
+
+108
+00:15:08,787 --> 00:15:09,817
+Lucía: Totalmente.
+
+109
+00:15:10,417 --> 00:15:11,560
+Narrador: Dice Lucía.
+
+110
+00:15:12,160 --> 00:15:21,118
+Lucía: Y también se disfruta más del proceso. Cuando vas siempre corriendo, ni siquiera te das cuenta de lo que estás consiguiendo. Solo miras lo que te falta por hacer.
+
+111
+00:15:21,718 --> 00:15:37,169
+Narrador: El narrador nota que la tarde avanza deprisa y que fuera ya empieza a oscurecer. Las luces de la calle se encienden una a una y reflejan un brillo cálido en el cristal de la cafetería. Lucía mira brevemente su reloj de pulsera, aunque no hace ademán de marcharse todavía.
+
+112
+00:15:37,769 --> 00:15:41,328
+Lucía: Bueno, y si todo sale bien con ese proyecto de investigación.
+
+113
+00:15:41,928 --> 00:15:43,071
+Narrador: Dice Lucía.
+
+114
+00:15:43,671 --> 00:15:46,775
+Lucía: ¿qué es lo que más te gustaría lograr el próximo año?
+
+115
+00:15:47,375 --> 00:15:53,558
+Mateo: A nivel profesional, me gustaría formar parte de un equipo donde se valore tanto el rigor como la cercanía.
+
+116
+00:15:54,158 --> 00:15:55,546
+Narrador: Responde Mateo.
+
+117
+00:15:56,146 --> 00:16:14,369
+Mateo: Quiero hacer un trabajo serio, bien fundamentado, pero que también sirva para entender mejor lo que ocurre en nuestro entorno y para dialogar con otras personas. Y a nivel personal, quiero mantener esta calma que siento ahora, leer más, pasar tiempo con la gente que me importa y no volver a caer en esa trampa de vivir solo para trabajar.
+
+118
+00:16:14,969 --> 00:16:16,493
+Lucía: Suena a un buen plan.
+
+119
+00:16:17,093 --> 00:16:20,362
+Narrador: Dice Lucía, levantando su taza como si brindara.
+
+120
+00:16:20,962 --> 00:16:28,462
+Lucía: Ningún plan sale perfecto al cien por cien, claro, pero tener una dirección clara ayuda muchísimo cuando llegan días difíciles.
+
+121
+00:16:29,062 --> 00:16:29,996
+Mateo: Sin duda.
+
+122
+00:16:30,596 --> 00:16:35,176
+Narrador: Responde Mateo, chocando suavemente su vaso de agua contra la taza de Lucía.
+
+123
+00:16:35,776 --> 00:16:38,062
+Mateo: ¿Y tú qué pides para el próximo año?
+
+124
+00:16:38,662 --> 00:16:40,852
+Lucía: Yo pido mantener la curiosidad.
+
+125
+00:16:41,452 --> 00:16:43,138
+Narrador: Dice Lucía, sonriendo.
+
+126
+00:16:43,738 --> 00:16:55,764
+Lucía: Mientras siga haciéndome preguntas, escuchando a los demás y buscando maneras de mejorar lo que hago, sé que no me voy a quedar estancada. Y, por supuesto, seguir teniendo tardes como esta para charlar sin prisas.
+
+127
+00:16:56,364 --> 00:17:19,994
+Narrador: El narrador concluye su observación viendo cómo Lucía y Mateo continúan conversando, ya con menos prisa y con una sensación compartida de claridad. Aunque ambos saben que los retos cotidianos seguirán ahí —el trabajo, los cambios de la ciudad, las dudas de vez en cuando—, el encuentro ha servido para recordarles lo importante que es detenerse, escuchar y construir una vida que tenga sentido para cada uno.

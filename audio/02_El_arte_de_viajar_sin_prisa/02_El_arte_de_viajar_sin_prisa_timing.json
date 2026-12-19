@@ -1,0 +1,569 @@
+{
+ "title": "El arte de viajar sin prisa",
+ "speakers": [
+  "Sofía",
+  "Mateo"
+ ],
+ "audio": "02_El_arte_de_viajar_sin_prisa.wav",
+ "duration": 770.8792,
+ "lines": [
+  {
+   "index": 1,
+   "speaker": "Sofía",
+   "voice": "ef_dora",
+   "text": "¡Hola, Mateo! Qué alegría verte. Perdona si he llegado cinco minutos tarde, pero el autobús iba llenísimo y ha tardado muchísimo en llegar hasta aquí. ¿Llevas mucho esperando?",
+   "start": 0.6,
+   "end": 10.3208,
+   "file": "lines/001_Sofía_7a8a9d0a.wav"
+  },
+  {
+   "index": 2,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "¡Hola, Sofía! No te preocupes, acabo de pedir un café y estaba mirando por la ventana. ¿Qué tal estás? Hace meses que no nos vemos a solas con calma.",
+   "start": 10.9208,
+   "end": 19.5695,
+   "file": "lines/002_Mateo_b79d06c4.wav"
+  },
+  {
+   "index": 3,
+   "speaker": "Sofía",
+   "voice": "ef_dora",
+   "text": "Pues muy bien, aunque con mucho trabajo. Justo esta mañana estaba revisando unas fotos antiguas en mi ordenador y me he dado cuenta de que hace cinco años viajaba de una manera completamente distinta a como lo hago ahora.",
+   "start": 20.1695,
+   "end": 32.8261,
+   "file": "lines/003_Sofía_c1a9ad23.wav"
+  },
+  {
+   "index": 4,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "¿Ah, sí? ¿En qué sentido? ¿Ahora viajas más o menos que antes?",
+   "start": 33.4261,
+   "end": 36.9592,
+   "file": "lines/004_Mateo_2b04b662.wav"
+  },
+  {
+   "index": 5,
+   "speaker": "Sofía",
+   "voice": "ef_dora",
+   "text": "Viajo más o menos igual en cuanto a número de días, pero de otra forma. Antes quería ver muchísimas cosas en muy poco tiempo. Hacía listas interminables de monumentos, museos, miradores y restaurantes recomendados en internet, y al final volvía a casa cansadísima, casi sin haber descansado ni haber disfrutado del ambiente del lugar.",
+   "start": 37.5592,
+   "end": 56.8146,
+   "file": "lines/005_Sofía_a816faa0.wav"
+  },
+  {
+   "index": 6,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Te entiendo perfectamente. A mí me pasaba lo mismo cuando era más joven. Recuerdo un viaje que hice a Italia hace unos años: en una semana intentamos ver Roma, Florencia y Venecia. Fue una locura. Pasábamos más tiempo en trenes, estaciones y haciendo colas que sentados en una plaza tomándonos algo y observando la vida diaria de la gente.",
+   "start": 57.4146,
+   "end": 76.9036,
+   "file": "lines/006_Mateo_a729d827.wav"
+  },
+  {
+   "index": 7,
+   "speaker": "Sofía",
+   "voice": "ef_dora",
+   "text": "Claro. Al final, cuando vas corriendo de un sitio a otro, todo se mezcla en tu memoria y parece que has visto una película rápida en lugar de haber estado allí. Ahora, cuando preparo un viaje, prefiero elegir solo una ciudad o una zona pequeña y quedarme más días en el mismo sitio.",
+   "start": 77.5036,
+   "end": 93.3755,
+   "file": "lines/007_Sofía_577beb36.wav"
+  },
+  {
+   "index": 8,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Eso cambia mucho la experiencia. Cuando te quedas varios días en un barrio, empiezas a reconocer las caras de los vecinos, vas a la misma panadería por las mañanas y ya no te sientes solo como un turista de paso.",
+   "start": 93.9755,
+   "end": 106.448,
+   "file": "lines/008_Mateo_eac83942.wav"
+  },
+  {
+   "index": 9,
+   "speaker": "Sofía",
+   "voice": "ef_dora",
+   "text": "Exactamente. Además, creo que las redes sociales han influido muchísimo en cómo viajamos hoy en día. Mucha gente elige un destino no porque le interese su historia o su cultura, sino porque ha visto una foto bonita en Instagram o un vídeo corto en internet.",
+   "start": 107.048,
+   "end": 121.73,
+   "file": "lines/009_Sofía_efb481b0.wav"
+  },
+  {
+   "index": 10,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Sí, es verdad. A veces vas a un mirador o a una calle famosa y ves a decenas de personas esperando su turno para hacerse exactamente la misma foto, sin mirar siquiera el paisaje con sus propios ojos. A mí eso me da un poco de pena, porque se pierde la espontaneidad.",
+   "start": 122.33,
+   "end": 137.5583,
+   "file": "lines/010_Mateo_1f7c2bea.wav"
+  },
+  {
+   "index": 11,
+   "speaker": "Sofía",
+   "voice": "ef_dora",
+   "text": "Totalmente. Y también pasa que, como todo el mundo va a los mismos sitios, los precios suben muchísimo y muchos lugares pierden su autenticidad. En algunas ciudades históricas ya casi no quedan tiendas tradicionales ni vecinos de toda la vida; todo está pensado para el turismo rápido.",
+   "start": 138.1583,
+   "end": 154.4299,
+   "file": "lines/011_Sofía_2090f555.wav"
+  },
+  {
+   "index": 12,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Por eso es tan importante que intentemos viajar de forma más responsable. No hace falta irse al otro lado del mundo para descubrir cosas interesantes. A veces hay pueblos o zonas naturales a dos horas de casa que no conocemos bien y que merecen mucho la pena.",
+   "start": 155.0299,
+   "end": 170.4286,
+   "file": "lines/012_Mateo_9ab3b21b.wav"
+  },
+  {
+   "index": 13,
+   "speaker": "Sofía",
+   "voice": "ef_dora",
+   "text": "Tienes toda la razón. El verano pasado fui a una comarca rural que estaba bastante cerca y me sorprendió muchísimo. No había grandes monumentos ni multitudes, pero había unos senderos preciosos entre bosques, mercados locales con productos de temporada y gente muy amable que tenía tiempo para charlar.",
+   "start": 171.0286,
+   "end": 188.6422,
+   "file": "lines/013_Sofía_6b1cb2ba.wav"
+  },
+  {
+   "index": 14,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "¿Y cómo te organizaste allí? ¿Buscaste información antes de salir o dejaste espacio para improvisar?",
+   "start": 189.2423,
+   "end": 195.1473,
+   "file": "lines/014_Mateo_8e0eae4d.wav"
+  },
+  {
+   "index": 15,
+   "speaker": "Sofía",
+   "voice": "ef_dora",
+   "text": "Busqué un par de rutas y un alojamiento sencillo, pero dejé casi todo abierto. Un día, por ejemplo, íbamos a comer en un pueblo y nos equivocamos de carretera. Paramos en una aldea muy pequeña donde había una fiesta local y acabamos probando una comida casera riquísima y escuchando música tradicional.",
+   "start": 195.7473,
+   "end": 213.2013,
+   "file": "lines/015_Sofía_280437c3.wav"
+  },
+  {
+   "index": 16,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "¡Qué buena historia! Esas son las cosas que luego recuerdas con más cariño. Cuando planificas cada hora del día, no dejas espacio para que ocurra nada inesperado, y muchas veces lo inesperado es lo mejor del viaje.",
+   "start": 213.8013,
+   "end": 226.3,
+   "file": "lines/016_Mateo_2c294d11.wav"
+  },
+  {
+   "index": 17,
+   "speaker": "Sofía",
+   "voice": "ef_dora",
+   "text": "De acuerdo, aunque tampoco quiero decir que improvisar siempre sea fácil. Si viajas en temporada alta o vas con poco tiempo, tener algo reservado te ahorra muchos problemas y discusiones.",
+   "start": 226.9,
+   "end": 238.0723,
+   "file": "lines/017_Sofía_c2f257ef.wav"
+  },
+  {
+   "index": 18,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Claro, hay que encontrar un equilibrio. Para mí, lo ideal es tener claro dónde voy a dormir los primeros días y qué dos o tres cosas me apetece mucho hacer, y dejar el resto libre para decidir sobre la marcha según el tiempo que haga o cómo me sienta ese día.",
+   "start": 238.6723,
+   "end": 253.3945,
+   "file": "lines/018_Mateo_8df1ffdf.wav"
+  },
+  {
+   "index": 19,
+   "speaker": "Sofía",
+   "voice": "ef_dora",
+   "text": "Me gusta esa idea. El tiempo es un factor clave, sobre todo si vas a hacer excursiones al aire libre. Si llueve a cántaros y tenías pensado caminar por la montaña, es mejor tener un plan alternativo, como visitar un pequeño museo local o quedarte leyendo en una cafetería.",
+   "start": 253.9945,
+   "end": 269.8369,
+   "file": "lines/019_Sofía_402e0ddf.wav"
+  },
+  {
+   "index": 20,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Hablando de leer, a mí me encanta llevar un libro cuando viajo, sobre todo si voy en tren o si paso las tardes tranquilas. A veces incluso leo alguna novela o un libro de historia ambientado en el lugar al que voy. Te ayuda a entender mejor por qué la ciudad es como es.",
+   "start": 270.4369,
+   "end": 285.3158,
+   "file": "lines/020_Mateo_22d86e02.wav"
+  },
+  {
+   "index": 21,
+   "speaker": "Sofía",
+   "voice": "ef_dora",
+   "text": "Qué buen hábito. Eso conecta mucho con lo que decíamos antes de conocer un lugar de verdad. No es solo ver edificios bonitos; también es entender su historia, sus costumbres, su gastronomía y los retos que tiene hoy en día.",
+   "start": 285.9158,
+   "end": 298.5577,
+   "file": "lines/021_Sofía_96a90207.wav"
+  },
+  {
+   "index": 22,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Sí, y también fijarse en los pequeños detalles cotidianos: cómo habla la gente, a qué hora cenan, cómo se mueven por la ciudad o qué tipo de transporte usan. En algunos sitios la vida empieza muy pronto y por la noche todo está cerrado, y en otros es justo al contrario.",
+   "start": 299.1577,
+   "end": 314.1296,
+   "file": "lines/022_Mateo_05c3672f.wav"
+  },
+  {
+   "index": 23,
+   "speaker": "Sofía",
+   "voice": "ef_dora",
+   "text": "Es curioso cómo cambia el ritmo de vida de un sitio a otro. Cuando estuve en el norte hace un par de años, me llamó muchísimo la atención que la gente salía a pasear o a hacer deporte a cualquier hora porque en verano había luz casi todo el día. Me costó un poco adaptar el horario al principio, pero luego me resultó muy agradable.",
+   "start": 314.7296,
+   "end": 332.7648,
+   "file": "lines/023_Sofía_a0ee649c.wav"
+  },
+  {
+   "index": 24,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "A mí me pasó algo parecido cuando estuve en el sur. Allí el calor apretaba al mediodía, así que la gente hacía vida sobre todo por la mañana temprano y a última hora de la tarde, cuando refrescaba. Si intentabas caminar a las tres de la tarde, no había nadie por la calle.",
+   "start": 333.3648,
+   "end": 348.8134,
+   "file": "lines/024_Mateo_65b91906.wav"
+  },
+  {
+   "index": 25,
+   "speaker": "Sofía",
+   "voice": "ef_dora",
+   "text": "Adaptarte al ritmo del lugar también forma parte del viaje. Si intentas imponer siempre tus propios horarios y costumbres, te pierdes una parte importante de la experiencia.",
+   "start": 349.4134,
+   "end": 359.4177,
+   "file": "lines/025_Sofía_e255fa01.wav"
+  },
+  {
+   "index": 26,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Aunque reconozco que con la comida a veces me cuesta un poco. No por no querer probar cosas nuevas, sino porque en algunos países se cena muy pronto, a las seis o a las siete de la tarde, y a esa hora yo todavía no tengo hambre.",
+   "start": 360.0177,
+   "end": 372.9168,
+   "file": "lines/026_Mateo_df2d60c9.wav"
+  },
+  {
+   "index": 27,
+   "speaker": "Sofía",
+   "voice": "ef_dora",
+   "text": "¡Ja, ja! A mí me pasa exactamente lo mismo. Si cenas a las seis, a las diez de la noche ya tienes hambre otra vez y no sabes qué hacer. Pero bueno, al final te acostumbras durante unos días y ya está.",
+   "start": 373.5168,
+   "end": 384.8642,
+   "file": "lines/027_Sofía_3d52c80b.wav"
+  },
+  {
+   "index": 28,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "La gastronomía es otra forma estupenda de conocer una cultura. No hace falta ir a restaurantes caros; a veces en un mercado o en un bar sencillo de barrio comes mejor, más barato y de forma más auténtica.",
+   "start": 385.4642,
+   "end": 397.5617,
+   "file": "lines/028_Mateo_6fb6c258.wav"
+  },
+  {
+   "index": 29,
+   "speaker": "Sofía",
+   "voice": "ef_dora",
+   "text": "Totalmente. Además, cuando preguntas a los locales qué suelen comer ellos, te recomiendan platos que no siempre aparecen en las guías turísticas más conocidas.",
+   "start": 398.1617,
+   "end": 407.5616,
+   "file": "lines/029_Sofía_7778e01f.wav"
+  },
+  {
+   "index": 30,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Eso sí, hay que tener cuidado con las recomendaciones si no sabes bien qué le gusta a cada persona. Una vez alguien me recomendó un plato tradicional que decían que era suave, y casi no pude terminarlo porque picaba muchísimo.",
+   "start": 408.1616,
+   "end": 421.3672,
+   "file": "lines/030_Mateo_2acd9ec3.wav"
+  },
+  {
+   "index": 31,
+   "speaker": "Sofía",
+   "voice": "ef_dora",
+   "text": "¡Qué mala pata! A mí me pasó algo parecido con un postre que parecía dulce y ligero, y era tan pesado que me quedé sin fuerzas para seguir caminando toda la tarde.",
+   "start": 421.9672,
+   "end": 431.143,
+   "file": "lines/031_Sofía_9216329a.wav"
+  },
+  {
+   "index": 32,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Son gajes del oficio del viajero. De todas formas, creo que hoy en día tenemos muchísimas facilidades para viajar que antes no existían: mapas en el teléfono, traductores instantáneos, información sobre horarios de transporte y reseñas de otros viajeros.",
+   "start": 431.743,
+   "end": 446.8715,
+   "file": "lines/032_Mateo_04840af0.wav"
+  },
+  {
+   "index": 33,
+   "speaker": "Sofía",
+   "voice": "ef_dora",
+   "text": "Es verdad, en ese sentido es muchísimo más cómodo. Antes tenías que llevar mapas en papel enormes que nunca se doblaban bien, preguntar direcciones en la calle cuando no entendías el idioma y consultar horarios en estaciones o en oficinas de turismo.",
+   "start": 447.4715,
+   "end": 462.192,
+   "file": "lines/033_Sofía_bbddf654.wav"
+  },
+  {
+   "index": 34,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Por otro lado, también tiene su lado negativo depender tanto del teléfono. A veces, si te quedas sin batería o sin cobertura, mucha gente se pone nerviosa porque no sabe cómo orientarse sin la pantalla.",
+   "start": 462.792,
+   "end": 474.6375,
+   "file": "lines/034_Mateo_8dd8e4ef.wav"
+  },
+  {
+   "index": 35,
+   "speaker": "Sofía",
+   "voice": "ef_dora",
+   "text": "Tienes razón. A mí me gusta tener siempre una alternativa, aunque sea apuntar en una libreta pequeña la dirección del alojamiento y el nombre de la parada o estación más cercana. Así, si pasa algo con el móvil, no me siento perdida.",
+   "start": 475.2375,
+   "end": 488.3339,
+   "file": "lines/035_Sofía_b1e33fad.wav"
+  },
+  {
+   "index": 36,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Qué práctica eres, Sofía. Yo soy un poco más desordenado con esas cosas, aunque últimamente intento llevar siempre una batería externa en la mochila por si acaso.",
+   "start": 488.9339,
+   "end": 498.5836,
+   "file": "lines/036_Mateo_334e7f9c.wav"
+  },
+  {
+   "index": 37,
+   "speaker": "Sofía",
+   "voice": "ef_dora",
+   "text": "Es una inversión muy útil. Y hablando de mochilas y equipaje, ¿tú eres de los que viajan con una mochila pequeña o de los que llevan una maleta grande llena de \"por si acaso\"?",
+   "start": 499.1836,
+   "end": 508.8512,
+   "file": "lines/037_Sofía_1ae4c2f4.wav"
+  },
+  {
+   "index": 38,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Antes llevaba demasiadas cosas. Metía tres pares de zapatos, chaquetas de más y ropa que luego ni siquiera me ponía. Ahora intento viajar más ligero, con una mochila o una maleta de cabina. Te mueves más rápido, cansa menos y te obliga a pensar mejor qué vas a necesitar.",
+   "start": 509.4512,
+   "end": 525.3509,
+   "file": "lines/038_Mateo_6a9e1113.wav"
+  },
+  {
+   "index": 39,
+   "speaker": "Sofía",
+   "voice": "ef_dora",
+   "text": "Yo he hecho el mismo cambio. Viajar ligero te da mucha libertad, sobre todo si tienes que caminar un rato hasta el alojamiento o coger varios medios de transporte. Además, si te falta algo básico, siempre lo puedes comprar allí.",
+   "start": 525.9509,
+   "end": 539.1097,
+   "file": "lines/039_Sofía_16b912ef.wav"
+  },
+  {
+   "index": 40,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Claro, no estamos en medio del desierto. Salvo en zonas muy aisladas, siempre hay tiendas o farmacias cerca.",
+   "start": 539.7097,
+   "end": 546.0842,
+   "file": "lines/040_Mateo_3b037f79.wav"
+  },
+  {
+   "index": 41,
+   "speaker": "Sofía",
+   "voice": "ef_dora",
+   "text": "Precisamente por eso, llevar solo lo necesario hace que el viaje sea más sencillo y más cómodo. Menos peso en la espalda y también menos preocupaciones en la cabeza.",
+   "start": 546.6842,
+   "end": 556.272,
+   "file": "lines/041_Sofía_05c07afd.wav"
+  },
+  {
+   "index": 42,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Oye, y cambiando un poco de enfoque dentro del mismo tema, ¿crees que viajar cambia a las personas o simplemente nos muestra cómo somos?",
+   "start": 556.872,
+   "end": 564.7054,
+   "file": "lines/042_Mateo_bb7624df.wav"
+  },
+  {
+   "index": 43,
+   "speaker": "Sofía",
+   "voice": "ef_dora",
+   "text": "Buena pregunta... Yo creo que un poco de las dos cosas. Cuando sales de tu rutina diaria y estás en un entorno diferente, tienes que resolver situaciones nuevas, comunicarte con gente distinta y adaptarte a imprevistos. Eso te hace más flexible y más paciente.",
+   "start": 565.3054,
+   "end": 580.3521,
+   "file": "lines/043_Sofía_9a0e8d6c.wav"
+  },
+  {
+   "index": 44,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Sí, estoy de acuerdo. También te ayuda a ver tus propios problemas desde otra perspectiva. Cuando estás lejos de tu día a día, dejas de darle tantas vueltas a cosas pequeñas que en casa te parecían enormes.",
+   "start": 580.9521,
+   "end": 592.7335,
+   "file": "lines/044_Mateo_fca9e54a.wav"
+  },
+  {
+   "index": 45,
+   "speaker": "Sofía",
+   "voice": "ef_dora",
+   "text": "Es como tomar distancia. Al volver, tu vida sigue igual, pero tú a veces miras tus rutinas con otros ojos y decides cambiar ciertos hábitos que no te hacían bien.",
+   "start": 593.3335,
+   "end": 602.8675,
+   "file": "lines/045_Sofía_1cb1782d.wav"
+  },
+  {
+   "index": 46,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Por ejemplo, valorar más el tiempo libre o no vivir siempre con tantas prisas. A mí me pasa que, después de un viaje tranquilo, intento mantener al menos durante unas semanas esa sensación de calma, aunque luego el trabajo y las obligaciones vuelvan a acelerarlo todo.",
+   "start": 603.4675,
+   "end": 619.0122,
+   "file": "lines/046_Mateo_acfa2609.wav"
+  },
+  {
+   "index": 47,
+   "speaker": "Sofía",
+   "voice": "ef_dora",
+   "text": "A mí me ocurre lo mismo. Es difícil mantener ese ritmo lento toda la vida cuando tienes tantas responsabilidades, pero aunque dure solo unos días o unas semanas, ya merece la pena.",
+   "start": 619.6122,
+   "end": 630.2601,
+   "file": "lines/047_Sofía_97057306.wav"
+  },
+  {
+   "index": 48,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Además, viajar no significa necesariamente irse lejos. A veces basta con cambiar de rutina un fin de semana: ir a un parque diferente, visitar una exposición, pasear por un barrio que no conoces o quedar con amigos en un sitio nuevo.",
+   "start": 630.8601,
+   "end": 644.7557,
+   "file": "lines/048_Mateo_e658f1c9.wav"
+  },
+  {
+   "index": 49,
+   "speaker": "Sofía",
+   "voice": "ef_dora",
+   "text": "Qué gran verdad. Al final, la actitud con la que miras lo que te rodea importa más que la distancia que recorras. Puedes estar en un lugar increíble y aburrirte si estás pendiente solo del móvil, o pasar una tarde fantástica cerca de casa si estás atento y con ganas de descubrir cosas.",
+   "start": 645.3557,
+   "end": 661.5781,
+   "file": "lines/049_Sofía_54b7c8ae.wav"
+  },
+  {
+   "index": 50,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Totalmente. Es cuestión de curiosidad y de tener la mente abierta. Si vas con la idea de que todo va a ser peor o más difícil que en tu casa, difícilmente vas a disfrutar; en cambio, si vas con curiosidad, hasta un pequeño contratiempo puede convertirse en una buena anécdota.",
+   "start": 662.1781,
+   "end": 678.176,
+   "file": "lines/050_Mateo_c2165134.wav"
+  },
+  {
+   "index": 51,
+   "speaker": "Sofía",
+   "voice": "ef_dora",
+   "text": "Como cuando nos perdimos en aquel pueblo y acabamos comiendo de maravilla. Si nos hubiéramos enfadado por el error en la carretera, nos habríamos perdido toda la tarde.",
+   "start": 678.776,
+   "end": 688.0267,
+   "file": "lines/051_Sofía_dfa67882.wav"
+  },
+  {
+   "index": 52,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Exacto. A veces un desvío no planeado es justamente lo que da sentido al viaje.",
+   "start": 688.6267,
+   "end": 693.5055,
+   "file": "lines/052_Mateo_96e702e0.wav"
+  },
+  {
+   "index": 53,
+   "speaker": "Sofía",
+   "voice": "ef_dora",
+   "text": "Bueno, pues ya que estamos hablando de planes tranquilos y sin prisas, ¿tienes pensado hacer algún viaje o alguna escapada pronto, por ejemplo en vacaciones o en los próximos meses?",
+   "start": 694.1055,
+   "end": 704.3277,
+   "file": "lines/053_Sofía_150826de.wav"
+  },
+  {
+   "index": 54,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Pues tengo un par de ideas, aunque todavía no he decidido nada seguro. Me gustaría hacer una escapada de tres o cuatro días a algún lugar con mar o con montaña, para desconectar un poco de las pantallas y caminar bastante.",
+   "start": 704.9277,
+   "end": 717.9505,
+   "file": "lines/054_Mateo_b1375dd7.wav"
+  },
+  {
+   "index": 55,
+   "speaker": "Sofía",
+   "voice": "ef_dora",
+   "text": "Suena muy bien. Si al final te animas y necesitas ideas o recomendaciones, avísame, que me encanta investigar rutas y sitios tranquilos.",
+   "start": 718.5505,
+   "end": 726.874,
+   "file": "lines/055_Sofía_47665002.wav"
+  },
+  {
+   "index": 56,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "¡Hecho! Y tú, ¿qué planes tienes? ¿Vas a salir algún fin de semana o prefieres quedarte tranquila por aquí?",
+   "start": 727.474,
+   "end": 733.5202,
+   "file": "lines/056_Mateo_93dd1840.wav"
+  },
+  {
+   "index": 57,
+   "speaker": "Sofía",
+   "voice": "ef_dora",
+   "text": "De momento quiero descansar un poco este mes, que he tenido semanas muy intensas, y quizá en un par de meses organice algo con calma. Sin listas interminables ni carreras, por supuesto.",
+   "start": 734.1202,
+   "end": 744.7927,
+   "file": "lines/057_Sofía_4692c9f0.wav"
+  },
+  {
+   "index": 58,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Me parece el mejor plan posible. Disfrutar del camino sin correr, que es de lo que se trata.",
+   "start": 745.3927,
+   "end": 750.6976,
+   "file": "lines/058_Mateo_2bdcbcba.wav"
+  },
+  {
+   "index": 59,
+   "speaker": "Sofía",
+   "voice": "ef_dora",
+   "text": "¡Totalmente! Bueno, Mateo, me ha encantado ponerme al día contigo. La próxima vez no dejemos pasar tantos meses para vernos.",
+   "start": 751.2976,
+   "end": 758.8517,
+   "file": "lines/059_Sofía_5c38d8f7.wav"
+  },
+  {
+   "index": 60,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "Prometido. Cuando quieras repetimos este café, pero esta vez con todavía más tiempo.",
+   "start": 759.4517,
+   "end": 764.3806,
+   "file": "lines/060_Mateo_2138ab35.wav"
+  },
+  {
+   "index": 61,
+   "speaker": "Sofía",
+   "voice": "ef_dora",
+   "text": "¡Trato hecho! Un abrazo, Mateo.",
+   "start": 764.9806,
+   "end": 766.945,
+   "file": "lines/061_Sofía_f1e89776.wav"
+  },
+  {
+   "index": 62,
+   "speaker": "Mateo",
+   "voice": "em_alex",
+   "text": "¡Un abrazo, Sofía! Que tengas muy buen día.",
+   "start": 767.545,
+   "end": 770.2792,
+   "file": "lines/062_Mateo_d5930c59.wav"
+  }
+ ]
+}
