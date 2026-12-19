@@ -125,6 +125,8 @@ def find_conversations():
             "video": rel(video) if os.path.exists(video) else None,
             "audio": rel(audio) if os.path.exists(audio) else None,
             "script": rel(script) if os.path.exists(script) else None,
+            "video_bytes": os.path.getsize(video) if os.path.exists(video) else 0,
+            "audio_bytes": os.path.getsize(audio) if os.path.exists(audio) else 0,
             "translation": f"data/translations/{cid}.json",
             "video_offset": offsets.get(cid, DEFAULT_VIDEO_OFFSET),
             "_lines": t["lines"],

@@ -27,6 +27,11 @@
   };
   const SPEAKER_COLORS = { "Lucía": "#ea580c", "Mateo": "#2563eb", "Sofía": "#9333ea", "Narrador": "#64748b" };
   const SPEEDS = [1, 0.85, 0.7];
+  const MEDIA_CACHE = "charla-media"; // shared with sw.js
+  const SHELL_CACHE = "charla-shell-v1"; // shared with sw.js
+  // what a conversation needs besides its video/audio: the app, the dictionary, verb tables, transcript, translation
+  const APP_FILES = ["./", "index.html", "css/app.css", "js/app.js", "manifest.webmanifest", "icons/icon.svg",
+    "data/conversations.json", "data/lexicon.json", "data/verbs.json"];
   const ICON = {
     play: '<svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>',
     pause: '<svg viewBox="0 0 24 24"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>',
@@ -115,6 +120,146 @@
     set(id, t) { localStorage.setItem("charla.pos." + id, String(Math.round(t))); },
   };
 
+  // ------------------------------------------------------------ offline downloads
+  // Videos/audio saved with the Cache API; sw.js serves them (with seeking) when offline.
+  const mb = (bytes) => (bytes / 1048576 < 10 ? (bytes / 1048576).toFixed(1) : Math.round(bytes / 1048576)) + " MB";
+  const offline = {
+    supported: "caches" in window && "serviceWorker" in navigator,
+    have: new Set(),   // pathnames saved in the media cache
+    jobs: {},          // url -> {loaded, total, ctrl}
+    errors: {},        // url -> message
+    path(url) { return new URL(url, location.href).pathname; },
+    has(url) { return !!url && this.have.has(this.path(url)); },
+    async refresh() {
+      if (!this.supported) return;
+      const keys = await (await caches.open(MEDIA_CACHE)).keys();
+      this.have = new Set(keys.map((r) => new URL(r.url).pathname));
+    },
+    async download(url, total, onChange, textFiles) {
+      if (this.jobs[url]) return;
+      const job = this.jobs[url] = { loaded: 0, total, ctrl: new AbortController() };
+      delete this.errors[url];
+      onChange();
+      try {
+        if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
+        // 1. the words, translations and conjugations (small, shared by all conversations)
+        if (textFiles && textFiles.length) {
+          const shell = await caches.open(SHELL_CACHE);
+          await Promise.all(textFiles.map(async (f) => {
+            const r = await fetch(f, { signal: job.ctrl.signal, cache: "no-cache" });
+            if (r.ok) await shell.put(f, r);
+          }));
+        }
+        // 2. the video or audio
+        const res = await fetch(url, { signal: job.ctrl.signal, cache: "no-store" });
+        if (!res.ok) throw new Error(`the server answered ${res.status}`);
+        job.total = parseInt(res.headers.get("content-length"), 10) || total;
+        const reader = res.body.getReader();
+        const chunks = [];
+        let lastPaint = 0;
+        for (;;) {
+          const { done, value } = await reader.read();
+          if (done) break;
+          chunks.push(value);
+          job.loaded += value.byteLength;
+          if (Date.now() - lastPaint > 150) { lastPaint = Date.now(); onChange(); }
+        }
+        const type = res.headers.get("content-type") || (url.endsWith(".mp3") ? "audio/mpeg" : "video/mp4");
+        const blob = new Blob(chunks, { type });
+        await (await caches.open(MEDIA_CACHE)).put(url, new Response(blob, {
+          headers: { "Content-Type": type, "Content-Length": String(blob.size) },
+        }));
+        this.have.add(this.path(url));
+      } catch (e) {
+        if (e.name !== "AbortError") {
+          this.errors[url] = e.name === "QuotaExceededError" ? "Not enough storage on this device" : "Download failed. Check your connection";
+        }
+      } finally {
+        delete this.jobs[url];
+        onChange();
+      }
+    },
+    cancel(url) { if (this.jobs[url]) this.jobs[url].ctrl.abort(); },
+    async remove(url) {
+      await (await caches.open(MEDIA_CACHE)).delete(url);
+      this.have.delete(this.path(url));
+    },
+    async removeAll() {
+      Object.keys(this.jobs).forEach((u) => this.cancel(u));
+      await caches.delete(MEDIA_CACHE);
+      this.have = new Set();
+    },
+  };
+
+  function dlButtonsHTML(c) {
+    const one = (kind, url, bytes, label) => {
+      if (!url) return "";
+      const job = offline.jobs[url];
+      if (job) {
+        const pct = job.total ? Math.min(100, Math.floor((job.loaded / job.total) * 100)) : 0;
+        return `<div class="dl busy"><div class="dl-bar"><span style="width:${pct}%"></span></div>
+          <span class="dl-txt">${label} ${pct}%</span>
+          <button class="dl-x" data-dl="cancel" data-kind="${kind}" data-id="${esc(c.id)}" aria-label="Cancel download">✕</button></div>`;
+      }
+      if (offline.has(url)) {
+        return `<div class="dl done"><span class="dl-txt">✓ ${label} saved · ${mb(bytes)}</span>
+          <button class="dl-rm" data-dl="remove" data-kind="${kind}" data-id="${esc(c.id)}" title="Delete from this device and free ${mb(bytes)}">Remove</button></div>`;
+      }
+      const err = offline.errors[url];
+      return `<button class="dl get" data-dl="get" data-kind="${kind}" data-id="${esc(c.id)}">⬇ ${label} · ${mb(bytes)}</button>
+        ${err ? `<span class="dl-err">${esc(err)}</span>` : ""}`;
+    };
+    const any = offline.has(c.video) || offline.has(c.audio);
+    return one("video", c.video, c.video_bytes, "Video") + one("audio", c.audio, c.audio_bytes, "Audio only")
+      + `<span class="dl-note">${any ? "Works offline, with translations, conjugations and transcript."
+        : "A download includes the translations, conjugations and transcript."}</span>`;
+  }
+
+  function paintDownloads() {
+    S.convs.forEach((c) => {
+      const row = document.getElementById("dl-" + c.id);
+      if (row) row.innerHTML = dlButtonsHTML(c);
+    });
+    paintStorage();
+  }
+
+  async function paintStorage() {
+    const el = $("#storage-line");
+    if (!el) return;
+    const saved = S.convs.reduce((n, c) => n + (offline.has(c.video) ? c.video_bytes : 0) + (offline.has(c.audio) ? c.audio_bytes : 0), 0);
+    el.innerHTML = saved
+      ? `Downloads on this device: ${mb(saved)}. <button class="dl-rm all" data-dl="remove-all">Remove all downloads</button>`
+      : "Going somewhere without internet? Download a conversation first. Audio only is about 6× smaller than video.";
+  }
+
+  function onDownloadClick(e) {
+    const b = e.target.closest("[data-dl]");
+    if (!b) return;
+    e.preventDefault();
+    if (b.dataset.dl === "remove-all") {
+      const total = S.convs.reduce((n, x) => n + (offline.has(x.video) ? x.video_bytes : 0) + (offline.has(x.audio) ? x.audio_bytes : 0), 0);
+      if (confirm(`Remove all downloaded videos and audio from this device? This frees ${mb(total)}. You can download them again later.`)) {
+        offline.removeAll().then(paintDownloads);
+      }
+      return;
+    }
+    const c = S.convs.find((x) => x.id === b.dataset.id);
+    if (!c) return;
+    const url = b.dataset.kind === "video" ? c.video : c.audio;
+    const bytes = b.dataset.kind === "video" ? c.video_bytes : c.audio_bytes;
+    const what = b.dataset.kind === "video" ? "video" : "audio";
+    if (b.dataset.dl === "get") offline.download(url, bytes, paintDownloads, APP_FILES.concat([c.timing, c.translation].filter(Boolean)));
+    else if (b.dataset.dl === "cancel") offline.cancel(url);
+    else if (b.dataset.dl === "remove" && confirm(`Remove the ${what} of “${c.title}” from this device? This frees ${mb(bytes)}.`)) {
+      offline.remove(url).then(paintDownloads);
+    }
+  }
+
+  function paintOnline() {
+    const chip = $("#offline-chip");
+    if (chip) chip.hidden = navigator.onLine;
+  }
+
   // ------------------------------------------------------------ text helpers
   function wordsHTML(text, line) {
     return text.split(WORD_SPLIT).map((part, i) =>
@@ -161,12 +306,14 @@
         <h1>¡Hola! Pick a conversation.</h1>
         <p>Watch, and tap any word you don't know. The video pauses and you get the English meaning first,
         and for verbs the full conjugation and how the verb changes in the past and future.</p>
+        ${offline.supported ? `<p class="storage-line" id="storage-line"></p>` : ""}
       </section>
       <section class="cards">
         ${S.convs.map((c) => {
           const p = c.duration ? Math.min(100, (progress.get(c.id) / (c.duration + (c.video_offset || 0))) * 100) : 0;
           return `
-          <a class="card" href="#/c/${encodeURIComponent(c.id)}">
+          <div class="card">
+          <a class="card-link" href="#/c/${encodeURIComponent(c.id)}">
             <div class="thumb">
               ${c.video ? `<video src="${esc(c.video)}#t=14" preload="metadata" muted playsinline tabindex="-1"></video>` : ""}
               <span class="num">${esc(c.number || "")}</span>
@@ -177,9 +324,17 @@
               <div class="meta">${esc(c.speakers.filter((s) => s !== "Narrador").join(" & "))} · ${fmt(c.duration)} min · ${c.lines} lines</div>
               ${p > 1 ? `<div class="progress-mini"><span style="width:${p.toFixed(1)}%"></span></div>` : ""}
             </div>
-          </a>`;
+          </a>
+          ${offline.supported ? `<div class="dl-row" id="dl-${esc(c.id)}">${dlButtonsHTML(c)}</div>` : ""}
+          </div>`;
         }).join("")}
       </section>`;
+    app.querySelector(".cards").addEventListener("click", onDownloadClick);
+    const sl = $("#storage-line");
+    if (sl) sl.addEventListener("click", onDownloadClick);
+    paintStorage();
+    // re-check what is really saved (the browser may have cleared storage)
+    offline.refresh().then(paintDownloads).catch(() => {});
   }
 
   // ------------------------------------------------------------ player
@@ -189,7 +344,9 @@
     S.conv = c;
     S.lineIdx = -1;
     document.title = `${c.title} — Charla`;
-    const useVideo = !!c.video;
+    // Offline with only the audio saved: play the audio. Otherwise the video.
+    const useVideo = !!c.video && !(!navigator.onLine && !offline.has(c.video) && offline.has(c.audio));
+    S.mode = useVideo ? "video" : "audio";
     app.innerHTML = `
       <section class="player">
         <div class="player-main">
@@ -203,7 +360,15 @@
             <div class="crop"><video id="media" src="${esc(c.video)}" preload="metadata" playsinline></video></div>
             <button class="stage-click" id="stage-click" aria-label="Play or pause"></button>
             <div class="big-play">${ICON.play}</div>
-          </div>` : `<audio id="media" src="${esc(c.audio)}" preload="metadata"></audio>`}
+          </div>` : `
+          <div class="stage audio-stage" id="stage">
+            <div class="audio-art"><span class="audio-icon">🎧</span><span>Audio only</span>
+              <small>${offline.has(c.audio) ? "Playing your downloaded audio" : "Listening without the video"}</small></div>
+            <audio id="media" src="${esc(c.audio)}" preload="metadata"></audio>
+            <button class="stage-click" id="stage-click" aria-label="Play or pause"></button>
+            <div class="big-play">${ICON.play}</div>
+          </div>`}
+          <div class="media-error" id="media-error" hidden></div>
           <div class="caption" id="caption"><div class="cap-hint">Loading the conversation…</div></div>
           <input class="seek" id="seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
           <div class="controls">
@@ -248,6 +413,14 @@
     media.addEventListener("ended", () => { setPlaying(false); progress.set(c.id, 0); });
     media.addEventListener("timeupdate", () => { if (media.paused) tick(); if (Math.round(media.currentTime) % 5 === 0) progress.set(c.id, media.currentTime); });
     media.addEventListener("loadedmetadata", tick);
+    media.addEventListener("error", () => {
+      const box = $("#media-error");
+      if (!box || !media.getAttribute("src")) return;
+      box.hidden = false;
+      box.textContent = navigator.onLine
+        ? "The video couldn't be loaded. Try reloading the page."
+        : "You're offline and this conversation isn't downloaded. You can still read the transcript and tap words. Next time you're online, press Download on the home page.";
+    });
 
     $("#btn-play").onclick = togglePlay;
     if ($("#stage-click")) $("#stage-click").onclick = togglePlay;
@@ -286,7 +459,7 @@
     S.conv = null;
   }
 
-  const offset = () => (S.conv && S.conv.video ? S.conv.video_offset || 0 : 0);
+  const offset = () => (S.conv && S.mode === "video" ? S.conv.video_offset || 0 : 0);
   const lines = () => (S.conv && S.convData[S.conv.id] ? S.convData[S.conv.id].lines : []);
 
   function currentLineIndex(t) {
@@ -697,6 +870,13 @@
   // ------------------------------------------------------------ start
   async function start() {
     updateSavedCount();
+    if (offline.supported) {
+      navigator.serviceWorker.register("sw.js").catch(() => {});
+      await offline.refresh().catch(() => {});
+    }
+    paintOnline();
+    window.addEventListener("online", paintOnline);
+    window.addEventListener("offline", paintOnline);
     try {
       S.convs = await getJSON("data/conversations.json");
     } catch (e) {

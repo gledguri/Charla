@@ -13,6 +13,8 @@
   "video": "video/01_El_arte_de_desconectar.mp4",
   "audio": "audio/01_El_arte_de_desconectar/01_El_arte_de_desconectar.mp3",
   "script": "script/01_El_arte_de_desconectar.md",
+  "video_bytes": 34939525,
+  "audio_bytes": 5824005,
   "translation": "data/translations/01_El_arte_de_desconectar.json",
   "video_offset": 3.5,
   "title_en": "The art of disconnecting"
@@ -31,6 +33,8 @@
   "video": "video/02_El_arte_de_viajar_sin_prisa.mp4",
   "audio": "audio/02_El_arte_de_viajar_sin_prisa/02_El_arte_de_viajar_sin_prisa.mp3",
   "script": "script/02_El_arte_de_viajar_sin_prisa.md",
+  "video_bytes": 39294200,
+  "audio_bytes": 6498549,
   "translation": "data/translations/02_El_arte_de_viajar_sin_prisa.json",
   "video_offset": 3.5,
   "title_en": "The art of travelling without hurrying"
@@ -50,6 +54,8 @@
   "video": "video/03_El_regreso_a_la_ciudad.mp4",
   "audio": "audio/03_El_regreso_a_la_ciudad/03_El_regreso_a_la_ciudad.mp3",
   "script": "script/03_El_regreso_a_la_ciudad.md",
+  "video_bytes": 49944785,
+  "audio_bytes": 8552085,
   "translation": "data/translations/03_El_regreso_a_la_ciudad.json",
   "video_offset": 3.5,
   "title_en": "The return to the city"
