@@ -27,12 +27,10 @@ screen like an app.
 After your first visit, the page, the dictionary, the verb tables and every transcript are saved on your
 device, so Charla opens without internet. Videos are big, so they are only saved when you ask:
 
-- On the home page, press **⬇ Video** (33–48 MB) or **⬇ Audio only** (6–8 MB) under a conversation.
-  Each download also saves the translations, conjugations and transcript.
-  When it says **✓ saved**, it plays offline, seeking included.
-- Done with it? **Remove** deletes that video or audio from your device and frees the space.
+- On the home page, press **⬇ Download** under a conversation (33–48 MB). It saves the video together with
+  the translations, conjugations and transcript. When it says **✓ Downloaded**, it plays offline, seeking included.
+- Done with it? **Remove** deletes it from your device and frees the space.
   **Remove all downloads** (at the top of the home page) clears every download at once.
-- Offline with only the audio saved, the player switches to audio-only with the same tappable subtitles.
 - Offline without a download, you can still read the transcript and tap words.
 - An **Offline** badge appears in the header when there's no connection.
 

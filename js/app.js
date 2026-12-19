@@ -191,28 +191,32 @@
     },
   };
 
+  // One download per conversation: the video (it has the sound) plus all its text data.
+  const convUrl = (c) => c.video || c.audio;
+  const convBytes = (c) => (c.video ? c.video_bytes : c.audio_bytes);
+  const isDownloaded = (c) => offline.has(convUrl(c));
+  // what a conversation takes on the device (counts an older audio-only download too)
+  const savedBytes = (c) => (offline.has(c.video) ? c.video_bytes : 0) + (offline.has(c.audio) ? c.audio_bytes : 0);
+
   function dlButtonsHTML(c) {
-    const one = (kind, url, bytes, label) => {
-      if (!url) return "";
-      const job = offline.jobs[url];
-      if (job) {
-        const pct = job.total ? Math.min(100, Math.floor((job.loaded / job.total) * 100)) : 0;
-        return `<div class="dl busy"><div class="dl-bar"><span style="width:${pct}%"></span></div>
-          <span class="dl-txt">${label} ${pct}%</span>
-          <button class="dl-x" data-dl="cancel" data-kind="${kind}" data-id="${esc(c.id)}" aria-label="Cancel download">✕</button></div>`;
-      }
-      if (offline.has(url)) {
-        return `<div class="dl done"><span class="dl-txt">✓ ${label} saved · ${mb(bytes)}</span>
-          <button class="dl-rm" data-dl="remove" data-kind="${kind}" data-id="${esc(c.id)}" title="Delete from this device and free ${mb(bytes)}">Remove</button></div>`;
-      }
-      const err = offline.errors[url];
-      return `<button class="dl get" data-dl="get" data-kind="${kind}" data-id="${esc(c.id)}">⬇ ${label} · ${mb(bytes)}</button>
-        ${err ? `<span class="dl-err">${esc(err)}</span>` : ""}`;
-    };
-    const any = offline.has(c.video) || offline.has(c.audio);
-    return one("video", c.video, c.video_bytes, "Video") + one("audio", c.audio, c.audio_bytes, "Audio only")
-      + `<span class="dl-note">${any ? "Works offline, with translations, conjugations and transcript."
-        : "A download includes the translations, conjugations and transcript."}</span>`;
+    const url = convUrl(c);
+    if (!url) return "";
+    const id = esc(c.id);
+    const job = offline.jobs[url];
+    if (job) {
+      const pct = job.total ? Math.min(100, Math.floor((job.loaded / job.total) * 100)) : 0;
+      return `<div class="dl busy"><div class="dl-bar"><span style="width:${pct}%"></span></div>
+        <span class="dl-txt">Downloading ${pct}%</span>
+        <button class="dl-x" data-dl="cancel" data-id="${id}" aria-label="Cancel download">✕</button></div>`;
+    }
+    if (isDownloaded(c)) {
+      return `<div class="dl done"><span class="dl-txt">✓ Downloaded · ${mb(savedBytes(c))}</span>
+        <button class="dl-rm" data-dl="remove" data-id="${id}" title="Delete from this device and free ${mb(savedBytes(c))}">Remove</button></div>
+        <span class="dl-note">Works offline, with translations, conjugations and transcript.</span>`;
+    }
+    const err = offline.errors[url];
+    return `<button class="dl get" data-dl="get" data-id="${id}">⬇ Download · ${mb(convBytes(c))}</button>
+      ${err ? `<span class="dl-err">${esc(err)}</span>` : `<span class="dl-note">Watch it offline, with translations and conjugations.</span>`}`;
   }
 
   function paintDownloads() {
@@ -226,10 +230,10 @@
   async function paintStorage() {
     const el = $("#storage-line");
     if (!el) return;
-    const saved = S.convs.reduce((n, c) => n + (offline.has(c.video) ? c.video_bytes : 0) + (offline.has(c.audio) ? c.audio_bytes : 0), 0);
+    const saved = S.convs.reduce((n, c) => n + savedBytes(c), 0);
     el.innerHTML = saved
       ? `Downloads on this device: ${mb(saved)}. <button class="dl-rm all" data-dl="remove-all">Remove all downloads</button>`
-      : "Going somewhere without internet? Download a conversation first. Audio only is about 6× smaller than video.";
+      : "Going somewhere without internet? Download a conversation first.";
   }
 
   function onDownloadClick(e) {
@@ -237,21 +241,21 @@
     if (!b) return;
     e.preventDefault();
     if (b.dataset.dl === "remove-all") {
-      const total = S.convs.reduce((n, x) => n + (offline.has(x.video) ? x.video_bytes : 0) + (offline.has(x.audio) ? x.audio_bytes : 0), 0);
-      if (confirm(`Remove all downloaded videos and audio from this device? This frees ${mb(total)}. You can download them again later.`)) {
+      const total = S.convs.reduce((n, x) => n + savedBytes(x), 0);
+      if (confirm(`Remove all downloaded conversations from this device? This frees ${mb(total)}. You can download them again later.`)) {
         offline.removeAll().then(paintDownloads);
       }
       return;
     }
     const c = S.convs.find((x) => x.id === b.dataset.id);
     if (!c) return;
-    const url = b.dataset.kind === "video" ? c.video : c.audio;
-    const bytes = b.dataset.kind === "video" ? c.video_bytes : c.audio_bytes;
-    const what = b.dataset.kind === "video" ? "video" : "audio";
-    if (b.dataset.dl === "get") offline.download(url, bytes, paintDownloads, APP_FILES.concat([c.timing, c.translation].filter(Boolean)));
-    else if (b.dataset.dl === "cancel") offline.cancel(url);
-    else if (b.dataset.dl === "remove" && confirm(`Remove the ${what} of “${c.title}” from this device? This frees ${mb(bytes)}.`)) {
-      offline.remove(url).then(paintDownloads);
+    const url = convUrl(c);
+    if (b.dataset.dl === "get") {
+      offline.download(url, convBytes(c), paintDownloads, APP_FILES.concat([c.timing, c.translation].filter(Boolean)));
+    } else if (b.dataset.dl === "cancel") {
+      offline.cancel(url);
+    } else if (b.dataset.dl === "remove" && confirm(`Remove “${c.title}” from this device? This frees ${mb(savedBytes(c))}.`)) {
+      Promise.all([c.video, c.audio].filter((u) => offline.has(u)).map((u) => offline.remove(u))).then(paintDownloads);
     }
   }
 
